@@ -44,7 +44,7 @@ namespace calculator
             }
         }
 
-        // Digits (button11 is your "3" button)
+        
         private void btn0_Click(object sender, EventArgs e) { AppendDigit("0"); }
         private void btn1_Click(object sender, EventArgs e) { AppendDigit("1"); }
         private void btn2_Click(object sender, EventArgs e) { AppendDigit("2"); }
