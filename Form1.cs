@@ -118,7 +118,7 @@ namespace calculator
             }
         }
 
-        // Equals
+        
         private void btnEquals_Click(object sender, EventArgs e)
         {
             try
@@ -158,7 +158,6 @@ namespace calculator
             }
         }
 
-        // Clear / CE / Backspace
         private void btnClear_Click(object sender, EventArgs e)
         {
             txtDisplay.Text = "0";
@@ -186,7 +185,6 @@ namespace calculator
             }
         }
 
-        // Percent / Sign / 1/x / x^2 / sqrt
         private void btnPercent_Click(object sender, EventArgs e)
         {
             if (double.TryParse(txtDisplay.Text, out double num))
