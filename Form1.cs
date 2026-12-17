@@ -738,7 +738,6 @@ namespace calculator
             txtDisplay.Text = Convert.ToString(currentValue, currentBase).ToUpper();
             UpdateBaseDisplays(currentValue);
 
-            // Enable/disable buttons based on active number base
             btnProg2.Enabled = newBase >= 8;
             btnProg3.Enabled = newBase >= 8;
             btnProg4.Enabled = newBase >= 8;
