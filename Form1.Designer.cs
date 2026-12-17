@@ -37,11 +37,11 @@
             this.btnNavStandard = new System.Windows.Forms.Button();
             this.panelProgrammer = new System.Windows.Forms.Panel();
             this.panelScientific = new System.Windows.Forms.Panel();
-            this.button29 = new System.Windows.Forms.Button();
-            this.button28 = new System.Windows.Forms.Button();
-            this.button27 = new System.Windows.Forms.Button();
-            this.button26 = new System.Windows.Forms.Button();
-            this.button25 = new System.Windows.Forms.Button();
+            this.btnSciLn = new System.Windows.Forms.Button();
+            this.btnSci0 = new System.Windows.Forms.Button();
+            this.btnSciEq = new System.Windows.Forms.Button();
+            this.btnSciAdd = new System.Windows.Forms.Button();
+            this.btnSciDecimal = new System.Windows.Forms.Button();
             this.btnSciLog = new System.Windows.Forms.Button();
             this.btnSci1 = new System.Windows.Forms.Button();
             this.btnSci2 = new System.Windows.Forms.Button();
@@ -92,7 +92,41 @@
             this.btnClear = new System.Windows.Forms.Button();
             this.btnCE = new System.Windows.Forms.Button();
             this.btnPercent = new System.Windows.Forms.Button();
+            this.lblHex = new System.Windows.Forms.Label();
+            this.lblDec = new System.Windows.Forms.Label();
+            this.lblBin = new System.Windows.Forms.Label();
+            this.lblOct = new System.Windows.Forms.Label();
+            this.btnBaseHex = new System.Windows.Forms.Button();
+            this.btnBaseDec = new System.Windows.Forms.Button();
+            this.btnBaseOct = new System.Windows.Forms.Button();
+            this.btnBaseBin = new System.Windows.Forms.Button();
+            this.btnProgA = new System.Windows.Forms.Button();
+            this.btnProgB = new System.Windows.Forms.Button();
+            this.btnProgLShift = new System.Windows.Forms.Button();
+            this.btnProgRShift = new System.Windows.Forms.Button();
+            this.btnProgClear = new System.Windows.Forms.Button();
+            this.btnProgC = new System.Windows.Forms.Button();
+            this.btnProgD = new System.Windows.Forms.Button();
+            this.btnProg7 = new System.Windows.Forms.Button();
+            this.btnProg8 = new System.Windows.Forms.Button();
+            this.btnProg9 = new System.Windows.Forms.Button();
+            this.btnProgE = new System.Windows.Forms.Button();
+            this.btnProgF = new System.Windows.Forms.Button();
+            this.btnProg4 = new System.Windows.Forms.Button();
+            this.btnProg5 = new System.Windows.Forms.Button();
+            this.btnProg6 = new System.Windows.Forms.Button();
+            this.btnProgAnd = new System.Windows.Forms.Button();
+            this.btnProgOr = new System.Windows.Forms.Button();
+            this.btnProg1 = new System.Windows.Forms.Button();
+            this.btnProg2 = new System.Windows.Forms.Button();
+            this.btnProg3 = new System.Windows.Forms.Button();
+            this.btnProgXor = new System.Windows.Forms.Button();
+            this.btnProgAdd = new System.Windows.Forms.Button();
+            this.btnProgSub = new System.Windows.Forms.Button();
+            this.btnProg0 = new System.Windows.Forms.Button();
+            this.btnProgEq = new System.Windows.Forms.Button();
             this.panelMenu.SuspendLayout();
+            this.panelProgrammer.SuspendLayout();
             this.panelScientific.SuspendLayout();
             this.panelStandard.SuspendLayout();
             this.SuspendLayout();
@@ -178,19 +212,51 @@
             // 
             // panelProgrammer
             // 
-            this.panelProgrammer.Location = new System.Drawing.Point(10, 163);
+            this.panelProgrammer.Controls.Add(this.btnProgEq);
+            this.panelProgrammer.Controls.Add(this.btnProg0);
+            this.panelProgrammer.Controls.Add(this.btnProgSub);
+            this.panelProgrammer.Controls.Add(this.btnProgAdd);
+            this.panelProgrammer.Controls.Add(this.btnProgXor);
+            this.panelProgrammer.Controls.Add(this.btnProg3);
+            this.panelProgrammer.Controls.Add(this.btnProg2);
+            this.panelProgrammer.Controls.Add(this.btnProg1);
+            this.panelProgrammer.Controls.Add(this.btnProgOr);
+            this.panelProgrammer.Controls.Add(this.btnProgAnd);
+            this.panelProgrammer.Controls.Add(this.btnProg6);
+            this.panelProgrammer.Controls.Add(this.btnProg5);
+            this.panelProgrammer.Controls.Add(this.btnProg4);
+            this.panelProgrammer.Controls.Add(this.btnProgF);
+            this.panelProgrammer.Controls.Add(this.btnProgE);
+            this.panelProgrammer.Controls.Add(this.btnProg9);
+            this.panelProgrammer.Controls.Add(this.btnProg8);
+            this.panelProgrammer.Controls.Add(this.btnProg7);
+            this.panelProgrammer.Controls.Add(this.btnProgD);
+            this.panelProgrammer.Controls.Add(this.btnProgC);
+            this.panelProgrammer.Controls.Add(this.btnProgClear);
+            this.panelProgrammer.Controls.Add(this.btnProgRShift);
+            this.panelProgrammer.Controls.Add(this.btnProgLShift);
+            this.panelProgrammer.Controls.Add(this.btnProgB);
+            this.panelProgrammer.Controls.Add(this.btnProgA);
+            this.panelProgrammer.Controls.Add(this.btnBaseBin);
+            this.panelProgrammer.Controls.Add(this.btnBaseOct);
+            this.panelProgrammer.Controls.Add(this.btnBaseDec);
+            this.panelProgrammer.Controls.Add(this.btnBaseHex);
+            this.panelProgrammer.Controls.Add(this.lblOct);
+            this.panelProgrammer.Controls.Add(this.lblBin);
+            this.panelProgrammer.Controls.Add(this.lblDec);
+            this.panelProgrammer.Controls.Add(this.lblHex);
+            this.panelProgrammer.Location = new System.Drawing.Point(10, 115);
             this.panelProgrammer.Name = "panelProgrammer";
-            this.panelProgrammer.Size = new System.Drawing.Size(322, 297);
+            this.panelProgrammer.Size = new System.Drawing.Size(322, 375);
             this.panelProgrammer.TabIndex = 4;
-            this.panelProgrammer.Visible = false;
             // 
             // panelScientific
             // 
-            this.panelScientific.Controls.Add(this.button29);
-            this.panelScientific.Controls.Add(this.button28);
-            this.panelScientific.Controls.Add(this.button27);
-            this.panelScientific.Controls.Add(this.button26);
-            this.panelScientific.Controls.Add(this.button25);
+            this.panelScientific.Controls.Add(this.btnSciLn);
+            this.panelScientific.Controls.Add(this.btnSci0);
+            this.panelScientific.Controls.Add(this.btnSciEq);
+            this.panelScientific.Controls.Add(this.btnSciAdd);
+            this.panelScientific.Controls.Add(this.btnSciDecimal);
             this.panelScientific.Controls.Add(this.btnSciLog);
             this.panelScientific.Controls.Add(this.btnSci1);
             this.panelScientific.Controls.Add(this.btnSci2);
@@ -220,51 +286,57 @@
             this.panelScientific.Name = "panelScientific";
             this.panelScientific.Size = new System.Drawing.Size(322, 345);
             this.panelScientific.TabIndex = 5;
+            this.panelScientific.Visible = false;
             // 
-            // button29
+            // btnSciLn
             // 
-            this.button29.Location = new System.Drawing.Point(4, 290);
-            this.button29.Name = "button29";
-            this.button29.Size = new System.Drawing.Size(60, 52);
-            this.button29.TabIndex = 29;
-            this.button29.Text = "sin";
-            this.button29.UseVisualStyleBackColor = true;
+            this.btnSciLn.Location = new System.Drawing.Point(4, 290);
+            this.btnSciLn.Name = "btnSciLn";
+            this.btnSciLn.Size = new System.Drawing.Size(60, 52);
+            this.btnSciLn.TabIndex = 29;
+            this.btnSciLn.Text = "ln";
+            this.btnSciLn.UseVisualStyleBackColor = true;
+            this.btnSciLn.Click += new System.EventHandler(this.btnSciLn_Click);
             // 
-            // button28
+            // btnSci0
             // 
-            this.button28.Location = new System.Drawing.Point(70, 290);
-            this.button28.Name = "button28";
-            this.button28.Size = new System.Drawing.Size(60, 52);
-            this.button28.TabIndex = 28;
-            this.button28.Text = "sin";
-            this.button28.UseVisualStyleBackColor = true;
+            this.btnSci0.Location = new System.Drawing.Point(70, 290);
+            this.btnSci0.Name = "btnSci0";
+            this.btnSci0.Size = new System.Drawing.Size(60, 52);
+            this.btnSci0.TabIndex = 28;
+            this.btnSci0.Text = "0";
+            this.btnSci0.UseVisualStyleBackColor = true;
+            this.btnSci0.Click += new System.EventHandler(this.btnSci0_Click);
             // 
-            // button27
+            // btnSciEq
             // 
-            this.button27.Location = new System.Drawing.Point(259, 290);
-            this.button27.Name = "button27";
-            this.button27.Size = new System.Drawing.Size(60, 52);
-            this.button27.TabIndex = 27;
-            this.button27.Text = "sin";
-            this.button27.UseVisualStyleBackColor = true;
+            this.btnSciEq.Location = new System.Drawing.Point(259, 290);
+            this.btnSciEq.Name = "btnSciEq";
+            this.btnSciEq.Size = new System.Drawing.Size(60, 52);
+            this.btnSciEq.TabIndex = 27;
+            this.btnSciEq.Text = "=";
+            this.btnSciEq.UseVisualStyleBackColor = true;
+            this.btnSciEq.Click += new System.EventHandler(this.btnSciEq_Click);
             // 
-            // button26
+            // btnSciAdd
             // 
-            this.button26.Location = new System.Drawing.Point(197, 290);
-            this.button26.Name = "button26";
-            this.button26.Size = new System.Drawing.Size(60, 52);
-            this.button26.TabIndex = 26;
-            this.button26.Text = "sin";
-            this.button26.UseVisualStyleBackColor = true;
+            this.btnSciAdd.Location = new System.Drawing.Point(197, 290);
+            this.btnSciAdd.Name = "btnSciAdd";
+            this.btnSciAdd.Size = new System.Drawing.Size(60, 52);
+            this.btnSciAdd.TabIndex = 26;
+            this.btnSciAdd.Text = "+";
+            this.btnSciAdd.UseVisualStyleBackColor = true;
+            this.btnSciAdd.Click += new System.EventHandler(this.btnSciAdd_Click);
             // 
-            // button25
+            // btnSciDecimal
             // 
-            this.button25.Location = new System.Drawing.Point(136, 290);
-            this.button25.Name = "button25";
-            this.button25.Size = new System.Drawing.Size(60, 52);
-            this.button25.TabIndex = 25;
-            this.button25.Text = "sin";
-            this.button25.UseVisualStyleBackColor = true;
+            this.btnSciDecimal.Location = new System.Drawing.Point(136, 290);
+            this.btnSciDecimal.Name = "btnSciDecimal";
+            this.btnSciDecimal.Size = new System.Drawing.Size(60, 52);
+            this.btnSciDecimal.TabIndex = 25;
+            this.btnSciDecimal.Text = ".";
+            this.btnSciDecimal.UseVisualStyleBackColor = true;
+            this.btnSciDecimal.Click += new System.EventHandler(this.btnSciDecimal_Click);
             // 
             // btnSciLog
             // 
@@ -274,6 +346,7 @@
             this.btnSciLog.TabIndex = 24;
             this.btnSciLog.Text = "log";
             this.btnSciLog.UseVisualStyleBackColor = true;
+            this.btnSciLog.Click += new System.EventHandler(this.btnSciLog_Click);
             // 
             // btnSci1
             // 
@@ -283,6 +356,7 @@
             this.btnSci1.TabIndex = 23;
             this.btnSci1.Text = "1";
             this.btnSci1.UseVisualStyleBackColor = true;
+            this.btnSci1.Click += new System.EventHandler(this.btnSci1_Click);
             // 
             // btnSci2
             // 
@@ -292,6 +366,7 @@
             this.btnSci2.TabIndex = 22;
             this.btnSci2.Text = "2";
             this.btnSci2.UseVisualStyleBackColor = true;
+            this.btnSci2.Click += new System.EventHandler(this.btnSci2_Click);
             // 
             // btnSciSub
             // 
@@ -301,6 +376,7 @@
             this.btnSciSub.TabIndex = 21;
             this.btnSciSub.Text = "-";
             this.btnSciSub.UseVisualStyleBackColor = true;
+            this.btnSciSub.Click += new System.EventHandler(this.btnSciSub_Click);
             // 
             // btnSci3
             // 
@@ -310,6 +386,7 @@
             this.btnSci3.TabIndex = 20;
             this.btnSci3.Text = "3";
             this.btnSci3.UseVisualStyleBackColor = true;
+            this.btnSci3.Click += new System.EventHandler(this.btnSci3_Click);
             // 
             // btnSciMul
             // 
@@ -319,6 +396,7 @@
             this.btnSciMul.TabIndex = 19;
             this.btnSciMul.Text = "*";
             this.btnSciMul.UseVisualStyleBackColor = true;
+            this.btnSciMul.Click += new System.EventHandler(this.btnSciMul_Click);
             // 
             // btnSci6
             // 
@@ -328,6 +406,7 @@
             this.btnSci6.TabIndex = 18;
             this.btnSci6.Text = "6";
             this.btnSci6.UseVisualStyleBackColor = true;
+            this.btnSci6.Click += new System.EventHandler(this.btnSci6_Click);
             // 
             // btnSci10Pow
             // 
@@ -337,6 +416,7 @@
             this.btnSci10Pow.TabIndex = 17;
             this.btnSci10Pow.Text = "10ˣ";
             this.btnSci10Pow.UseVisualStyleBackColor = true;
+            this.btnSci10Pow.Click += new System.EventHandler(this.btnSci10Pow_Click);
             // 
             // btnSci4
             // 
@@ -346,6 +426,7 @@
             this.btnSci4.TabIndex = 16;
             this.btnSci4.Text = "4";
             this.btnSci4.UseVisualStyleBackColor = true;
+            this.btnSci4.Click += new System.EventHandler(this.btnSci4_Click);
             // 
             // btnSci5
             // 
@@ -355,6 +436,7 @@
             this.btnSci5.TabIndex = 15;
             this.btnSci5.Text = "5";
             this.btnSci5.UseVisualStyleBackColor = true;
+            this.btnSci5.Click += new System.EventHandler(this.btnSci5_Click);
             // 
             // btnSciPow
             // 
@@ -364,6 +446,7 @@
             this.btnSciPow.TabIndex = 14;
             this.btnSciPow.Text = "xʸ";
             this.btnSciPow.UseVisualStyleBackColor = true;
+            this.btnSciPow.Click += new System.EventHandler(this.btnSciPow_Click);
             // 
             // btnSci7
             // 
@@ -373,6 +456,7 @@
             this.btnSci7.TabIndex = 13;
             this.btnSci7.Text = "7";
             this.btnSci7.UseVisualStyleBackColor = true;
+            this.btnSci7.Click += new System.EventHandler(this.btnSci7_Click);
             // 
             // btnSciDiv
             // 
@@ -382,6 +466,7 @@
             this.btnSciDiv.TabIndex = 12;
             this.btnSciDiv.Text = "/";
             this.btnSciDiv.UseVisualStyleBackColor = true;
+            this.btnSciDiv.Click += new System.EventHandler(this.btnSciDiv_Click);
             // 
             // btnSci9
             // 
@@ -391,6 +476,7 @@
             this.btnSci9.TabIndex = 11;
             this.btnSci9.Text = "9";
             this.btnSci9.UseVisualStyleBackColor = true;
+            this.btnSci9.Click += new System.EventHandler(this.btnSci9_Click);
             // 
             // btnSci8
             // 
@@ -400,6 +486,7 @@
             this.btnSci8.TabIndex = 10;
             this.btnSci8.Text = "8";
             this.btnSci8.UseVisualStyleBackColor = true;
+            this.btnSci8.Click += new System.EventHandler(this.btnSci8_Click);
             // 
             // btnSciPi
             // 
@@ -409,6 +496,7 @@
             this.btnSciPi.TabIndex = 9;
             this.btnSciPi.Text = "π";
             this.btnSciPi.UseVisualStyleBackColor = true;
+            this.btnSciPi.Click += new System.EventHandler(this.btnSciPi_Click);
             // 
             // btnSciE
             // 
@@ -418,6 +506,7 @@
             this.btnSciE.TabIndex = 8;
             this.btnSciE.Text = "e";
             this.btnSciE.UseVisualStyleBackColor = true;
+            this.btnSciE.Click += new System.EventHandler(this.btnSciE_Click);
             // 
             // btnSciAbs
             // 
@@ -427,6 +516,7 @@
             this.btnSciAbs.TabIndex = 7;
             this.btnSciAbs.Text = "|x|";
             this.btnSciAbs.UseVisualStyleBackColor = true;
+            this.btnSciAbs.Click += new System.EventHandler(this.btnSciAbs_Click);
             // 
             // btnSciFact
             // 
@@ -436,6 +526,7 @@
             this.btnSciFact.TabIndex = 6;
             this.btnSciFact.Text = "n!";
             this.btnSciFact.UseVisualStyleBackColor = true;
+            this.btnSciFact.Click += new System.EventHandler(this.btnSciFact_Click);
             // 
             // btnSciMod
             // 
@@ -445,6 +536,7 @@
             this.btnSciMod.TabIndex = 5;
             this.btnSciMod.Text = "mod";
             this.btnSciMod.UseVisualStyleBackColor = true;
+            this.btnSciMod.Click += new System.EventHandler(this.btnSciMod_Click);
             // 
             // btnSciCos
             // 
@@ -464,6 +556,7 @@
             this.btnSciTan.TabIndex = 3;
             this.btnSciTan.Text = "tan";
             this.btnSciTan.UseVisualStyleBackColor = true;
+            this.btnSciTan.Click += new System.EventHandler(this.btnSciTan_Click);
             // 
             // btnSciClear
             // 
@@ -473,6 +566,7 @@
             this.btnSciClear.TabIndex = 2;
             this.btnSciClear.Text = "C";
             this.btnSciClear.UseVisualStyleBackColor = true;
+            this.btnSciClear.Click += new System.EventHandler(this.btnSciClear_Click);
             // 
             // btnSciBack
             // 
@@ -482,6 +576,7 @@
             this.btnSciBack.TabIndex = 1;
             this.btnSciBack.Text = "⌫";
             this.btnSciBack.UseVisualStyleBackColor = true;
+            this.btnSciBack.Click += new System.EventHandler(this.btnSciBack_Click);
             // 
             // btnSciSin
             // 
@@ -491,6 +586,7 @@
             this.btnSciSin.TabIndex = 0;
             this.btnSciSin.Text = "sin";
             this.btnSciSin.UseVisualStyleBackColor = true;
+            this.btnSciSin.Click += new System.EventHandler(this.btnSciSin_Click);
             // 
             // panelStandard
             // 
@@ -520,7 +616,7 @@
             this.panelStandard.Controls.Add(this.btnPercent);
             this.panelStandard.Location = new System.Drawing.Point(10, 121);
             this.panelStandard.Name = "panelStandard";
-            this.panelStandard.Size = new System.Drawing.Size(322, 281);
+            this.panelStandard.Size = new System.Drawing.Size(322, 350);
             this.panelStandard.TabIndex = 6;
             // 
             // btnPlusMinus
@@ -787,14 +883,352 @@
             this.btnPercent.UseVisualStyleBackColor = true;
             this.btnPercent.Click += new System.EventHandler(this.btnPercent_Click);
             // 
+            // lblHex
+            // 
+            this.lblHex.AutoSize = true;
+            this.lblHex.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblHex.Location = new System.Drawing.Point(81, 14);
+            this.lblHex.Name = "lblHex";
+            this.lblHex.Size = new System.Drawing.Size(20, 23);
+            this.lblHex.TabIndex = 0;
+            this.lblHex.Text = "0";
+            this.lblHex.Click += new System.EventHandler(this.lblHex_Click);
+            // 
+            // lblDec
+            // 
+            this.lblDec.AutoSize = true;
+            this.lblDec.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDec.Location = new System.Drawing.Point(82, 42);
+            this.lblDec.Name = "lblDec";
+            this.lblDec.Size = new System.Drawing.Size(20, 23);
+            this.lblDec.TabIndex = 1;
+            this.lblDec.Text = "0";
+            this.lblDec.Click += new System.EventHandler(this.lblDec_Click);
+            // 
+            // lblBin
+            // 
+            this.lblBin.AutoSize = true;
+            this.lblBin.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblBin.Location = new System.Drawing.Point(82, 100);
+            this.lblBin.Name = "lblBin";
+            this.lblBin.Size = new System.Drawing.Size(20, 23);
+            this.lblBin.TabIndex = 2;
+            this.lblBin.Text = "0";
+            this.lblBin.Click += new System.EventHandler(this.lblBin_Click);
+            // 
+            // lblOct
+            // 
+            this.lblOct.AutoSize = true;
+            this.lblOct.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblOct.Location = new System.Drawing.Point(82, 71);
+            this.lblOct.Name = "lblOct";
+            this.lblOct.Size = new System.Drawing.Size(20, 23);
+            this.lblOct.TabIndex = 3;
+            this.lblOct.Text = "0";
+            this.lblOct.Click += new System.EventHandler(this.lblOct_Click);
+            // 
+            // btnBaseHex
+            // 
+            this.btnBaseHex.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBaseHex.Location = new System.Drawing.Point(4, 9);
+            this.btnBaseHex.Name = "btnBaseHex";
+            this.btnBaseHex.Size = new System.Drawing.Size(60, 32);
+            this.btnBaseHex.TabIndex = 4;
+            this.btnBaseHex.Text = "HEX";
+            this.btnBaseHex.UseVisualStyleBackColor = true;
+            this.btnBaseHex.Click += new System.EventHandler(this.btnBaseHex_Click);
+            // 
+            // btnBaseDec
+            // 
+            this.btnBaseDec.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBaseDec.Location = new System.Drawing.Point(4, 42);
+            this.btnBaseDec.Name = "btnBaseDec";
+            this.btnBaseDec.Size = new System.Drawing.Size(60, 32);
+            this.btnBaseDec.TabIndex = 5;
+            this.btnBaseDec.Text = "DEC";
+            this.btnBaseDec.UseVisualStyleBackColor = true;
+            this.btnBaseDec.Click += new System.EventHandler(this.btnBaseDec_Click);
+            // 
+            // btnBaseOct
+            // 
+            this.btnBaseOct.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBaseOct.Location = new System.Drawing.Point(4, 66);
+            this.btnBaseOct.Name = "btnBaseOct";
+            this.btnBaseOct.Size = new System.Drawing.Size(60, 32);
+            this.btnBaseOct.TabIndex = 6;
+            this.btnBaseOct.Text = "OCT";
+            this.btnBaseOct.UseVisualStyleBackColor = true;
+            this.btnBaseOct.Click += new System.EventHandler(this.btnBaseOct_Click);
+            // 
+            // btnBaseBin
+            // 
+            this.btnBaseBin.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBaseBin.Location = new System.Drawing.Point(4, 95);
+            this.btnBaseBin.Name = "btnBaseBin";
+            this.btnBaseBin.Size = new System.Drawing.Size(60, 32);
+            this.btnBaseBin.TabIndex = 7;
+            this.btnBaseBin.Text = "BIN";
+            this.btnBaseBin.UseVisualStyleBackColor = true;
+            this.btnBaseBin.Click += new System.EventHandler(this.btnBaseBin_Click);
+            // 
+            // btnProgA
+            // 
+            this.btnProgA.Location = new System.Drawing.Point(1, 130);
+            this.btnProgA.Name = "btnProgA";
+            this.btnProgA.Size = new System.Drawing.Size(60, 44);
+            this.btnProgA.TabIndex = 8;
+            this.btnProgA.Text = "A";
+            this.btnProgA.UseVisualStyleBackColor = true;
+            this.btnProgA.Click += new System.EventHandler(this.btnProgA_Click);
+            // 
+            // btnProgB
+            // 
+            this.btnProgB.Location = new System.Drawing.Point(65, 130);
+            this.btnProgB.Name = "btnProgB";
+            this.btnProgB.Size = new System.Drawing.Size(60, 44);
+            this.btnProgB.TabIndex = 9;
+            this.btnProgB.Text = "B";
+            this.btnProgB.UseVisualStyleBackColor = true;
+            this.btnProgB.Click += new System.EventHandler(this.btnProgB_Click);
+            // 
+            // btnProgLShift
+            // 
+            this.btnProgLShift.Location = new System.Drawing.Point(133, 126);
+            this.btnProgLShift.Name = "btnProgLShift";
+            this.btnProgLShift.Size = new System.Drawing.Size(60, 44);
+            this.btnProgLShift.TabIndex = 10;
+            this.btnProgLShift.Text = "<<";
+            this.btnProgLShift.UseVisualStyleBackColor = true;
+            this.btnProgLShift.Click += new System.EventHandler(this.btnProgLShift_Click);
+            // 
+            // btnProgRShift
+            // 
+            this.btnProgRShift.Location = new System.Drawing.Point(194, 126);
+            this.btnProgRShift.Name = "btnProgRShift";
+            this.btnProgRShift.Size = new System.Drawing.Size(60, 44);
+            this.btnProgRShift.TabIndex = 11;
+            this.btnProgRShift.Text = ">>";
+            this.btnProgRShift.UseVisualStyleBackColor = true;
+            this.btnProgRShift.Click += new System.EventHandler(this.btnProgRShift_Click);
+            // 
+            // btnProgClear
+            // 
+            this.btnProgClear.Location = new System.Drawing.Point(255, 126);
+            this.btnProgClear.Name = "btnProgClear";
+            this.btnProgClear.Size = new System.Drawing.Size(60, 44);
+            this.btnProgClear.TabIndex = 12;
+            this.btnProgClear.Text = "CLR";
+            this.btnProgClear.UseVisualStyleBackColor = true;
+            this.btnProgClear.Click += new System.EventHandler(this.btnProgClear_Click);
+            // 
+            // btnProgC
+            // 
+            this.btnProgC.Location = new System.Drawing.Point(2, 176);
+            this.btnProgC.Name = "btnProgC";
+            this.btnProgC.Size = new System.Drawing.Size(60, 44);
+            this.btnProgC.TabIndex = 13;
+            this.btnProgC.Text = "C";
+            this.btnProgC.UseVisualStyleBackColor = true;
+            this.btnProgC.Click += new System.EventHandler(this.btnProgC_Click);
+            // 
+            // btnProgD
+            // 
+            this.btnProgD.Location = new System.Drawing.Point(65, 176);
+            this.btnProgD.Name = "btnProgD";
+            this.btnProgD.Size = new System.Drawing.Size(60, 44);
+            this.btnProgD.TabIndex = 14;
+            this.btnProgD.Text = "D";
+            this.btnProgD.UseVisualStyleBackColor = true;
+            this.btnProgD.Click += new System.EventHandler(this.btnProgD_Click);
+            // 
+            // btnProg7
+            // 
+            this.btnProg7.Location = new System.Drawing.Point(131, 176);
+            this.btnProg7.Name = "btnProg7";
+            this.btnProg7.Size = new System.Drawing.Size(60, 44);
+            this.btnProg7.TabIndex = 15;
+            this.btnProg7.Text = "7";
+            this.btnProg7.UseVisualStyleBackColor = true;
+            this.btnProg7.Click += new System.EventHandler(this.btnProg7_Click);
+            // 
+            // btnProg8
+            // 
+            this.btnProg8.Location = new System.Drawing.Point(194, 176);
+            this.btnProg8.Name = "btnProg8";
+            this.btnProg8.Size = new System.Drawing.Size(60, 44);
+            this.btnProg8.TabIndex = 16;
+            this.btnProg8.Text = "8";
+            this.btnProg8.UseVisualStyleBackColor = true;
+            this.btnProg8.Click += new System.EventHandler(this.btnProg8_Click);
+            // 
+            // btnProg9
+            // 
+            this.btnProg9.Location = new System.Drawing.Point(255, 176);
+            this.btnProg9.Name = "btnProg9";
+            this.btnProg9.Size = new System.Drawing.Size(60, 44);
+            this.btnProg9.TabIndex = 17;
+            this.btnProg9.Text = "9";
+            this.btnProg9.UseVisualStyleBackColor = true;
+            this.btnProg9.Click += new System.EventHandler(this.btnProg9_Click);
+            // 
+            // btnProgE
+            // 
+            this.btnProgE.Location = new System.Drawing.Point(3, 226);
+            this.btnProgE.Name = "btnProgE";
+            this.btnProgE.Size = new System.Drawing.Size(60, 44);
+            this.btnProgE.TabIndex = 18;
+            this.btnProgE.Text = "E";
+            this.btnProgE.UseVisualStyleBackColor = true;
+            this.btnProgE.Click += new System.EventHandler(this.btnProgE_Click);
+            // 
+            // btnProgF
+            // 
+            this.btnProgF.Location = new System.Drawing.Point(65, 226);
+            this.btnProgF.Name = "btnProgF";
+            this.btnProgF.Size = new System.Drawing.Size(60, 44);
+            this.btnProgF.TabIndex = 19;
+            this.btnProgF.Text = "F";
+            this.btnProgF.UseVisualStyleBackColor = true;
+            this.btnProgF.Click += new System.EventHandler(this.btnProgF_Click);
+            // 
+            // btnProg4
+            // 
+            this.btnProg4.Location = new System.Drawing.Point(131, 226);
+            this.btnProg4.Name = "btnProg4";
+            this.btnProg4.Size = new System.Drawing.Size(60, 44);
+            this.btnProg4.TabIndex = 20;
+            this.btnProg4.Text = "4";
+            this.btnProg4.UseVisualStyleBackColor = true;
+            this.btnProg4.Click += new System.EventHandler(this.btnProg4_Click);
+            // 
+            // btnProg5
+            // 
+            this.btnProg5.Location = new System.Drawing.Point(194, 226);
+            this.btnProg5.Name = "btnProg5";
+            this.btnProg5.Size = new System.Drawing.Size(60, 44);
+            this.btnProg5.TabIndex = 21;
+            this.btnProg5.Text = "5";
+            this.btnProg5.UseVisualStyleBackColor = true;
+            this.btnProg5.Click += new System.EventHandler(this.button14_Click);
+            // 
+            // btnProg6
+            // 
+            this.btnProg6.Location = new System.Drawing.Point(255, 226);
+            this.btnProg6.Name = "btnProg6";
+            this.btnProg6.Size = new System.Drawing.Size(60, 44);
+            this.btnProg6.TabIndex = 22;
+            this.btnProg6.Text = "6";
+            this.btnProg6.UseVisualStyleBackColor = true;
+            this.btnProg6.Click += new System.EventHandler(this.btnProg6_Click);
+            // 
+            // btnProgAnd
+            // 
+            this.btnProgAnd.Location = new System.Drawing.Point(4, 276);
+            this.btnProgAnd.Name = "btnProgAnd";
+            this.btnProgAnd.Size = new System.Drawing.Size(60, 44);
+            this.btnProgAnd.TabIndex = 23;
+            this.btnProgAnd.Text = "AND";
+            this.btnProgAnd.UseVisualStyleBackColor = true;
+            this.btnProgAnd.Click += new System.EventHandler(this.btnProgAnd_Click);
+            // 
+            // btnProgOr
+            // 
+            this.btnProgOr.Location = new System.Drawing.Point(65, 276);
+            this.btnProgOr.Name = "btnProgOr";
+            this.btnProgOr.Size = new System.Drawing.Size(60, 44);
+            this.btnProgOr.TabIndex = 24;
+            this.btnProgOr.Text = "OR";
+            this.btnProgOr.UseVisualStyleBackColor = true;
+            this.btnProgOr.Click += new System.EventHandler(this.btnProgOr_Click);
+            // 
+            // btnProg1
+            // 
+            this.btnProg1.Location = new System.Drawing.Point(131, 276);
+            this.btnProg1.Name = "btnProg1";
+            this.btnProg1.Size = new System.Drawing.Size(60, 44);
+            this.btnProg1.TabIndex = 25;
+            this.btnProg1.Text = "1";
+            this.btnProg1.UseVisualStyleBackColor = true;
+            this.btnProg1.Click += new System.EventHandler(this.btnProg1_Click);
+            // 
+            // btnProg2
+            // 
+            this.btnProg2.Location = new System.Drawing.Point(194, 276);
+            this.btnProg2.Name = "btnProg2";
+            this.btnProg2.Size = new System.Drawing.Size(60, 44);
+            this.btnProg2.TabIndex = 26;
+            this.btnProg2.Text = "2";
+            this.btnProg2.UseVisualStyleBackColor = true;
+            this.btnProg2.Click += new System.EventHandler(this.button19_Click);
+            // 
+            // btnProg3
+            // 
+            this.btnProg3.Location = new System.Drawing.Point(255, 276);
+            this.btnProg3.Name = "btnProg3";
+            this.btnProg3.Size = new System.Drawing.Size(60, 44);
+            this.btnProg3.TabIndex = 27;
+            this.btnProg3.Text = "3";
+            this.btnProg3.UseVisualStyleBackColor = true;
+            this.btnProg3.Click += new System.EventHandler(this.button20_Click);
+            // 
+            // btnProgXor
+            // 
+            this.btnProgXor.Location = new System.Drawing.Point(4, 326);
+            this.btnProgXor.Name = "btnProgXor";
+            this.btnProgXor.Size = new System.Drawing.Size(60, 44);
+            this.btnProgXor.TabIndex = 28;
+            this.btnProgXor.Text = "XOR";
+            this.btnProgXor.UseVisualStyleBackColor = true;
+            this.btnProgXor.Click += new System.EventHandler(this.btnProgXor_Click);
+            // 
+            // btnProgAdd
+            // 
+            this.btnProgAdd.Location = new System.Drawing.Point(65, 326);
+            this.btnProgAdd.Name = "btnProgAdd";
+            this.btnProgAdd.Size = new System.Drawing.Size(60, 44);
+            this.btnProgAdd.TabIndex = 29;
+            this.btnProgAdd.Text = "+";
+            this.btnProgAdd.UseVisualStyleBackColor = true;
+            this.btnProgAdd.Click += new System.EventHandler(this.btnProgAdd_Click);
+            // 
+            // btnProgSub
+            // 
+            this.btnProgSub.Location = new System.Drawing.Point(131, 326);
+            this.btnProgSub.Name = "btnProgSub";
+            this.btnProgSub.Size = new System.Drawing.Size(60, 44);
+            this.btnProgSub.TabIndex = 30;
+            this.btnProgSub.Text = "-";
+            this.btnProgSub.UseVisualStyleBackColor = true;
+            this.btnProgSub.Click += new System.EventHandler(this.btnProgSub_Click);
+            // 
+            // btnProg0
+            // 
+            this.btnProg0.Location = new System.Drawing.Point(194, 326);
+            this.btnProg0.Name = "btnProg0";
+            this.btnProg0.Size = new System.Drawing.Size(60, 44);
+            this.btnProg0.TabIndex = 31;
+            this.btnProg0.Text = "0";
+            this.btnProg0.UseVisualStyleBackColor = true;
+            this.btnProg0.Click += new System.EventHandler(this.btnProg0_Click);
+            // 
+            // btnProgEq
+            // 
+            this.btnProgEq.Location = new System.Drawing.Point(255, 326);
+            this.btnProgEq.Name = "btnProgEq";
+            this.btnProgEq.Size = new System.Drawing.Size(60, 44);
+            this.btnProgEq.TabIndex = 32;
+            this.btnProgEq.Text = "=";
+            this.btnProgEq.UseVisualStyleBackColor = true;
+            this.btnProgEq.Click += new System.EventHandler(this.btnProgEq_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(342, 532);
+            this.Controls.Add(this.panelProgrammer);
             this.Controls.Add(this.panelScientific);
             this.Controls.Add(this.panelStandard);
-            this.Controls.Add(this.panelProgrammer);
             this.Controls.Add(this.panelMenu);
             this.Controls.Add(this.txtDisplay);
             this.Controls.Add(this.lblMode);
@@ -805,6 +1239,8 @@
             this.Text = "Calculator";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.panelMenu.ResumeLayout(false);
+            this.panelProgrammer.ResumeLayout(false);
+            this.panelProgrammer.PerformLayout();
             this.panelScientific.ResumeLayout(false);
             this.panelStandard.ResumeLayout(false);
             this.ResumeLayout(false);
@@ -858,11 +1294,11 @@
         private System.Windows.Forms.Button btnSciTan;
         private System.Windows.Forms.Button btnSciClear;
         private System.Windows.Forms.Button btnSciBack;
-        private System.Windows.Forms.Button button29;
-        private System.Windows.Forms.Button button28;
-        private System.Windows.Forms.Button button27;
-        private System.Windows.Forms.Button button26;
-        private System.Windows.Forms.Button button25;
+        private System.Windows.Forms.Button btnSciLn;
+        private System.Windows.Forms.Button btnSci0;
+        private System.Windows.Forms.Button btnSciEq;
+        private System.Windows.Forms.Button btnSciAdd;
+        private System.Windows.Forms.Button btnSciDecimal;
         private System.Windows.Forms.Button btnSciLog;
         private System.Windows.Forms.Button btnSci1;
         private System.Windows.Forms.Button btnSci2;
@@ -878,6 +1314,39 @@
         private System.Windows.Forms.Button btnSciDiv;
         private System.Windows.Forms.Button btnSci9;
         private System.Windows.Forms.Button btnSci8;
+        private System.Windows.Forms.Label lblOct;
+        private System.Windows.Forms.Label lblBin;
+        private System.Windows.Forms.Label lblDec;
+        private System.Windows.Forms.Label lblHex;
+        private System.Windows.Forms.Button btnBaseBin;
+        private System.Windows.Forms.Button btnBaseOct;
+        private System.Windows.Forms.Button btnBaseDec;
+        private System.Windows.Forms.Button btnBaseHex;
+        private System.Windows.Forms.Button btnProgA;
+        private System.Windows.Forms.Button btnProg3;
+        private System.Windows.Forms.Button btnProg2;
+        private System.Windows.Forms.Button btnProg1;
+        private System.Windows.Forms.Button btnProgOr;
+        private System.Windows.Forms.Button btnProgAnd;
+        private System.Windows.Forms.Button btnProg6;
+        private System.Windows.Forms.Button btnProg5;
+        private System.Windows.Forms.Button btnProg4;
+        private System.Windows.Forms.Button btnProgF;
+        private System.Windows.Forms.Button btnProgE;
+        private System.Windows.Forms.Button btnProg9;
+        private System.Windows.Forms.Button btnProg8;
+        private System.Windows.Forms.Button btnProg7;
+        private System.Windows.Forms.Button btnProgD;
+        private System.Windows.Forms.Button btnProgC;
+        private System.Windows.Forms.Button btnProgClear;
+        private System.Windows.Forms.Button btnProgRShift;
+        private System.Windows.Forms.Button btnProgLShift;
+        private System.Windows.Forms.Button btnProgB;
+        private System.Windows.Forms.Button btnProgEq;
+        private System.Windows.Forms.Button btnProg0;
+        private System.Windows.Forms.Button btnProgSub;
+        private System.Windows.Forms.Button btnProgAdd;
+        private System.Windows.Forms.Button btnProgXor;
     }
 }
 

@@ -91,6 +91,12 @@ namespace calculator
                             throw new DivideByZeroException("Cannot divide by zero.");
                         result = firstNumber / secondNumber;
                         break;
+                    case "pow": result = Math.Pow(firstNumber, secondNumber); break;
+                    case "mod":
+                        if (secondNumber == 0)
+                            throw new DivideByZeroException("Cannot divide by zero.");
+                        result = firstNumber % secondNumber;
+                        break;
                     default:
                         return;
                 }
@@ -234,6 +240,381 @@ namespace calculator
         }
 
         private void button4_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double deg))
+            {
+                txtDisplay.Text = Math.Cos(deg * Math.PI / 180).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSciSin_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double deg))
+            {
+                txtDisplay.Text = Math.Sin(deg * Math.PI / 180).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSciTan_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double deg))
+            {
+                txtDisplay.Text = Math.Tan(deg * Math.PI / 180).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSciClear_Click(object sender, EventArgs e)
+        {
+            btnClear_Click(sender, e);
+        }
+
+        private void btnSciBack_Click(object sender, EventArgs e)
+        {
+            btnBackspace_Click(sender, e);
+        }
+
+        private void btnSciPi_Click(object sender, EventArgs e)
+        {
+            txtDisplay.Text = Math.PI.ToString();
+            isNewEntry = true;
+        }
+
+        private void btnSciE_Click(object sender, EventArgs e)
+        {
+            txtDisplay.Text = Math.E.ToString();
+            isNewEntry = true;
+        }
+
+
+        private void btnSciAbs_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double num))
+            {
+                txtDisplay.Text = Math.Abs(num).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSciFact_Click(object sender, EventArgs e)
+        {
+            if (int.TryParse(txtDisplay.Text, out int n))
+            {
+                if (n < 0 || n > 20)
+                {
+                    MessageBox.Show("Enter a whole number between 0 and 20.", "Math Error");
+                    return;
+                }
+
+                long fact = 1;
+                for (int i = 2; i <= n; i++)
+                {
+                    fact *= i;
+                }
+                txtDisplay.Text = fact.ToString();
+                isNewEntry = true;
+            }
+            else
+            {
+                MessageBox.Show("Factorial requires a whole integer.", "Invalid Input");
+            }
+        }
+
+        private void btnSciMod_Click(object sender, EventArgs e)
+        {
+            SetOperator("mod");
+        }
+
+        private void btnSciPow_Click(object sender, EventArgs e)
+        {
+            SetOperator("pow");
+        }
+
+        private void btnSci7_Click(object sender, EventArgs e)
+        {
+            AppendDigit("7");
+        }
+
+        private void btnSci8_Click(object sender, EventArgs e)
+        {
+            AppendDigit("8");
+        }
+
+
+        private void btnSci9_Click(object sender, EventArgs e)
+        {
+            AppendDigit("9");   
+        }
+
+        private void btnSciDiv_Click(object sender, EventArgs e)
+        {
+            SetOperator("/");
+        }
+
+        private void btnSci10Pow_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double num))
+            {
+                txtDisplay.Text = Math.Pow(10, num).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSci4_Click(object sender, EventArgs e)
+        {
+            AppendDigit("4");
+        }
+
+        
+
+        private void btnSci5_Click(object sender, EventArgs e)
+        {
+            AppendDigit("5");
+        }
+
+        private void btnSci6_Click(object sender, EventArgs e)
+        {
+            AppendDigit("6");
+        }
+
+        private void btnSciMul_Click(object sender, EventArgs e)
+        {
+            SetOperator("*");
+        }
+
+        private void btnSciLog_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double num))
+            {
+                if (num <= 0)
+                {
+                    MessageBox.Show("Invalid input for log.", "Math Error");
+                    return;
+                }
+                txtDisplay.Text = Math.Log10(num).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSci1_Click(object sender, EventArgs e)
+        {
+            AppendDigit("1");
+        }
+
+        private void btnSci2_Click(object sender, EventArgs e)
+        {
+            AppendDigit("2");
+        }
+
+        
+
+        private void btnSci3_Click(object sender, EventArgs e)
+        {
+            AppendDigit("3");
+        }
+
+        private void btnSciSub_Click(object sender, EventArgs e)
+        {
+            SetOperator("-");
+        }
+
+        private void btnSciLn_Click(object sender, EventArgs e)
+        {
+            if (double.TryParse(txtDisplay.Text, out double num))
+            {
+                if (num <= 0)
+                {
+                    MessageBox.Show("Invalid input for ln.", "Math Error");
+                    return;
+                }
+                txtDisplay.Text = Math.Log(num).ToString();
+                isNewEntry = true;
+            }
+        }
+
+        private void btnSci0_Click(object sender, EventArgs e)
+        {
+            AppendDigit("0");
+        }
+
+        private void btnSciDecimal_Click(object sender, EventArgs e)
+        {
+            btnDecimal_Click(sender, e);
+        }
+
+        private void btnSciAdd_Click(object sender, EventArgs e)
+        {
+            SetOperator("+");
+        }
+
+        private void btnSciEq_Click(object sender, EventArgs e)
+        {
+            btnEquals_Click(sender, e);
+        }
+
+        private void button14_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button19_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button20_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBaseHex_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBaseDec_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBaseOct_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnBaseBin_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblHex_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblDec_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblOct_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblBin_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgA_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgB_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgLShift_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgRShift_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgClear_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgC_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgD_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgE_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgF_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgAnd_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgOr_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgXor_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgAdd_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgSub_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProg0_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProgEq_Click(object sender, EventArgs e)
         {
 
         }
