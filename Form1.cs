@@ -676,8 +676,12 @@ namespace calculator
                 
                 switch (progOperator)
                 {
-                    case "+": result = progFirstNumber + secondNumber; break;
-                    case "-": result = progFirstNumber - secondNumber; break;
+                    case "+": 
+                        result = progFirstNumber + secondNumber; 
+                        break;
+                    case "-": 
+                        result = progFirstNumber - secondNumber;
+                        break;
                     case "AND": result = progFirstNumber & secondNumber; break;
                     case "OR": result = progFirstNumber | secondNumber; break;
                     case "XOR": result = progFirstNumber ^ secondNumber; break;
