@@ -682,12 +682,23 @@ namespace calculator
                     case "-": 
                         result = progFirstNumber - secondNumber;
                         break;
-                    case "AND": result = progFirstNumber & secondNumber; break;
-                    case "OR": result = progFirstNumber | secondNumber; break;
-                    case "XOR": result = progFirstNumber ^ secondNumber; break;
-                    case "<<": result = progFirstNumber << (int)secondNumber; break;
-                    case ">>": result = progFirstNumber >> (int)secondNumber; break;
-                    default: return;
+                    case "AND": 
+                        result = progFirstNumber & secondNumber; 
+                        break;
+                    case "OR": 
+                        result = progFirstNumber | secondNumber; 
+                        break;
+                    case "XOR": 
+                        result = progFirstNumber ^ secondNumber; 
+                        break;
+                    case "<<": 
+                        result = progFirstNumber << (int)secondNumber; 
+                        break;
+                    case ">>": 
+                        result = progFirstNumber >> (int)secondNumber; 
+                        break;
+                    default: 
+                        return;
                 }
 
                 txtDisplay.Text = Convert.ToString(result, currentBase).ToUpper();
