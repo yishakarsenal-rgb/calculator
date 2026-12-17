@@ -8,7 +8,10 @@ namespace calculator
         private double firstNumber = 0;
         private string currentOperator = "";
         private bool isNewEntry = true;
-
+        private long progFirstNumber = 0;
+        private string progOperator = "";
+        private int currentBase = 10; // 16 = HEX, 10 = DEC, 8 = OCT, 2 = BIN
+        private bool isProgNewEntry = true;
         public Form1()
         {
             InitializeComponent();
@@ -236,7 +239,9 @@ namespace calculator
             panelProgrammer.Visible = true;
             panelMenu.Visible = false;
             txtDisplay.Text = "0";
-            isNewEntry = true;
+            progFirstNumber = 0;
+            progOperator = "";
+            SetProgrammerBase(10);
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -456,37 +461,37 @@ namespace calculator
 
         private void button14_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("5");
         }
 
         private void button19_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("2");
         }
 
         private void button20_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("3");
         }
 
         private void btnBaseHex_Click(object sender, EventArgs e)
         {
-
+            SetProgrammerBase(16);
         }
 
         private void btnBaseDec_Click(object sender, EventArgs e)
         {
-
+            SetProgrammerBase(10);
         }
 
         private void btnBaseOct_Click(object sender, EventArgs e)
         {
-
+            SetProgrammerBase(8);
         }
 
         private void btnBaseBin_Click(object sender, EventArgs e)
         {
-
+            SetProgrammerBase(2);
         }
 
         private void lblHex_Click(object sender, EventArgs e)
@@ -511,112 +516,228 @@ namespace calculator
 
         private void btnProgA_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("A");
         }
 
         private void btnProgB_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("B");
         }
 
         private void btnProgLShift_Click(object sender, EventArgs e)
         {
-
+            SetProgOperator("<<");
         }
 
         private void btnProgRShift_Click(object sender, EventArgs e)
         {
-
+            SetProgOperator(">>");
         }
 
         private void btnProgClear_Click(object sender, EventArgs e)
         {
-
+            txtDisplay.Text = "0";
+            progFirstNumber = 0;
+            progOperator = "";
+            UpdateBaseDisplays(0);
+            isProgNewEntry = true;
         }
 
         private void btnProgC_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("C");
         }
 
         private void btnProgD_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("D");
         }
 
         private void btnProg7_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("7");
         }
 
         private void btnProg8_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("8");
         }
 
         private void btnProg9_Click(object sender, EventArgs e)
         {
+            AppendProgDigit("9");
 
         }
 
         private void btnProgE_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("E");
         }
 
         private void btnProgF_Click(object sender, EventArgs e)
         {
+            AppendProgDigit("F");
 
         }
 
         private void btnProg4_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("4");
         }
 
         private void btnProg6_Click(object sender, EventArgs e)
         {
+            AppendProgDigit("6");
 
         }
 
         private void btnProgAnd_Click(object sender, EventArgs e)
         {
-
+            SetProgOperator("AND");
         }
 
         private void btnProgOr_Click(object sender, EventArgs e)
         {
+            SetProgOperator("OR");
 
         }
 
         private void btnProg1_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("1");
         }
 
         private void btnProgXor_Click(object sender, EventArgs e)
         {
-
+            SetProgOperator("XOR");
         }
 
         private void btnProgAdd_Click(object sender, EventArgs e)
         {
-
+            SetProgOperator("+");
         }
 
         private void btnProgSub_Click(object sender, EventArgs e)
         {
-
+            SetProgOperator("-");
         }
 
         private void btnProg0_Click(object sender, EventArgs e)
         {
-
+            AppendProgDigit("0");
         }
 
         private void btnProgEq_Click(object sender, EventArgs e)
         {
+            try
+            {
+                long secondNumber = Convert.ToInt64(txtDisplay.Text, currentBase);
+                long result = 0;
 
+                switch (progOperator)
+                {
+                    case "+": result = progFirstNumber + secondNumber; break;
+                    case "-": result = progFirstNumber - secondNumber; break;
+                    case "AND": result = progFirstNumber & secondNumber; break;
+                    case "OR": result = progFirstNumber | secondNumber; break;
+                    case "XOR": result = progFirstNumber ^ secondNumber; break;
+                    case "<<": result = progFirstNumber << (int)secondNumber; break;
+                    case ">>": result = progFirstNumber >> (int)secondNumber; break;
+                    default: return;
+                }
+
+                txtDisplay.Text = Convert.ToString(result, currentBase).ToUpper();
+                UpdateBaseDisplays(result);
+                progOperator = "";
+                isProgNewEntry = true;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Programmer Error");
+                txtDisplay.Text = "0";
+                UpdateBaseDisplays(0);
+                isProgNewEntry = true;
+            }
+        }
+        private void UpdateBaseDisplays(long value)
+        {
+            lblHex.Text = Convert.ToString(value, 16).ToUpper();
+            lblDec.Text = Convert.ToString(value, 10);
+            lblOct.Text = Convert.ToString(value, 8);
+            lblBin.Text = Convert.ToString(value, 2);
+        }
+
+        private void SetProgrammerBase(int newBase)
+        {
+            long currentValue = 0;
+            try
+            {
+                currentValue = Convert.ToInt64(txtDisplay.Text, currentBase);
+            }
+            catch
+            {
+                currentValue = 0;
+            }
+
+            currentBase = newBase;
+            txtDisplay.Text = Convert.ToString(currentValue, currentBase).ToUpper();
+            UpdateBaseDisplays(currentValue);
+
+            // Enable/disable buttons based on active number base
+            btnProg2.Enabled = newBase >= 8;
+            btnProg3.Enabled = newBase >= 8;
+            btnProg4.Enabled = newBase >= 8;
+            btnProg5.Enabled = newBase >= 8;
+            btnProg6.Enabled = newBase >= 8;
+            btnProg7.Enabled = newBase >= 8;
+            btnProg8.Enabled = newBase >= 10;
+            btnProg9.Enabled = newBase >= 10;
+
+            btnProgA.Enabled = newBase == 16;
+            btnProgB.Enabled = newBase == 16;
+            btnProgC.Enabled = newBase == 16;
+            btnProgD.Enabled = newBase == 16;
+            btnProgE.Enabled = newBase == 16;
+            btnProgF.Enabled = newBase == 16;
+
+            isProgNewEntry = true;
+        }
+
+        private void AppendProgDigit(string digit)
+        {
+            if (isProgNewEntry || txtDisplay.Text == "0")
+            {
+                txtDisplay.Text = digit;
+                isProgNewEntry = false;
+            }
+            else
+            {
+                txtDisplay.Text += digit;
+            }
+
+            try
+            {
+                long val = Convert.ToInt64(txtDisplay.Text, currentBase);
+                UpdateBaseDisplays(val);
+            }
+            catch
+            {
+                MessageBox.Show("Number is too large for 64-bit integer.", "Overflow Error");
+            }
+        }
+
+        private void SetProgOperator(string op)
+        {
+            try
+            {
+                progFirstNumber = Convert.ToInt64(txtDisplay.Text, currentBase);
+                progOperator = op;
+                isProgNewEntry = true;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Input Error");
+            }
         }
     }
 }
