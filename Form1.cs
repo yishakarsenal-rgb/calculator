@@ -239,7 +239,7 @@ namespace calculator
             }
         }
 
-        // Menu Navigation
+        
         private void btnMenu_Click(object sender, EventArgs e)
         {
             panelMenu.Visible = !panelMenu.Visible;
