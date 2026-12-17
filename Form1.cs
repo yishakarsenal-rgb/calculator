@@ -232,5 +232,10 @@ namespace calculator
             txtDisplay.Text = "0";
             isNewEntry = true;
         }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
