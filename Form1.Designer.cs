@@ -77,11 +77,11 @@
             this.btnSciDiv = new System.Windows.Forms.Button();
             this.btnSci7 = new System.Windows.Forms.Button();
             this.btnSciPow = new System.Windows.Forms.Button();
-            this.button15 = new System.Windows.Forms.Button();
-            this.button16 = new System.Windows.Forms.Button();
-            this.button17 = new System.Windows.Forms.Button();
-            this.button18 = new System.Windows.Forms.Button();
-            this.button19 = new System.Windows.Forms.Button();
+            this.btnSci5 = new System.Windows.Forms.Button();
+            this.btnSci4 = new System.Windows.Forms.Button();
+            this.btnSci10Pow = new System.Windows.Forms.Button();
+            this.btnSci6 = new System.Windows.Forms.Button();
+            this.btnSciMul = new System.Windows.Forms.Button();
             this.button20 = new System.Windows.Forms.Button();
             this.button21 = new System.Windows.Forms.Button();
             this.button22 = new System.Windows.Forms.Button();
@@ -196,11 +196,11 @@
             this.panelScientific.Controls.Add(this.button22);
             this.panelScientific.Controls.Add(this.button21);
             this.panelScientific.Controls.Add(this.button20);
-            this.panelScientific.Controls.Add(this.button19);
-            this.panelScientific.Controls.Add(this.button18);
-            this.panelScientific.Controls.Add(this.button17);
-            this.panelScientific.Controls.Add(this.button16);
-            this.panelScientific.Controls.Add(this.button15);
+            this.panelScientific.Controls.Add(this.btnSciMul);
+            this.panelScientific.Controls.Add(this.btnSci6);
+            this.panelScientific.Controls.Add(this.btnSci10Pow);
+            this.panelScientific.Controls.Add(this.btnSci4);
+            this.panelScientific.Controls.Add(this.btnSci5);
             this.panelScientific.Controls.Add(this.btnSciPow);
             this.panelScientific.Controls.Add(this.btnSci7);
             this.panelScientific.Controls.Add(this.btnSciDiv);
@@ -652,50 +652,50 @@
             this.btnSciPow.Text = "xʸ";
             this.btnSciPow.UseVisualStyleBackColor = true;
             // 
-            // button15
+            // btnSci5
             // 
-            this.button15.Location = new System.Drawing.Point(136, 180);
-            this.button15.Name = "button15";
-            this.button15.Size = new System.Drawing.Size(60, 52);
-            this.button15.TabIndex = 15;
-            this.button15.Text = "sin";
-            this.button15.UseVisualStyleBackColor = true;
+            this.btnSci5.Location = new System.Drawing.Point(136, 180);
+            this.btnSci5.Name = "btnSci5";
+            this.btnSci5.Size = new System.Drawing.Size(60, 52);
+            this.btnSci5.TabIndex = 15;
+            this.btnSci5.Text = "5";
+            this.btnSci5.UseVisualStyleBackColor = true;
             // 
-            // button16
+            // btnSci4
             // 
-            this.button16.Location = new System.Drawing.Point(70, 180);
-            this.button16.Name = "button16";
-            this.button16.Size = new System.Drawing.Size(60, 52);
-            this.button16.TabIndex = 16;
-            this.button16.Text = "sin";
-            this.button16.UseVisualStyleBackColor = true;
+            this.btnSci4.Location = new System.Drawing.Point(70, 180);
+            this.btnSci4.Name = "btnSci4";
+            this.btnSci4.Size = new System.Drawing.Size(60, 52);
+            this.btnSci4.TabIndex = 16;
+            this.btnSci4.Text = "4";
+            this.btnSci4.UseVisualStyleBackColor = true;
             // 
-            // button17
+            // btnSci10Pow
             // 
-            this.button17.Location = new System.Drawing.Point(4, 180);
-            this.button17.Name = "button17";
-            this.button17.Size = new System.Drawing.Size(60, 52);
-            this.button17.TabIndex = 17;
-            this.button17.Text = "sin";
-            this.button17.UseVisualStyleBackColor = true;
+            this.btnSci10Pow.Location = new System.Drawing.Point(4, 180);
+            this.btnSci10Pow.Name = "btnSci10Pow";
+            this.btnSci10Pow.Size = new System.Drawing.Size(60, 52);
+            this.btnSci10Pow.TabIndex = 17;
+            this.btnSci10Pow.Text = "10ˣ";
+            this.btnSci10Pow.UseVisualStyleBackColor = true;
             // 
-            // button18
+            // btnSci6
             // 
-            this.button18.Location = new System.Drawing.Point(197, 180);
-            this.button18.Name = "button18";
-            this.button18.Size = new System.Drawing.Size(60, 52);
-            this.button18.TabIndex = 18;
-            this.button18.Text = "sin";
-            this.button18.UseVisualStyleBackColor = true;
+            this.btnSci6.Location = new System.Drawing.Point(197, 180);
+            this.btnSci6.Name = "btnSci6";
+            this.btnSci6.Size = new System.Drawing.Size(60, 52);
+            this.btnSci6.TabIndex = 18;
+            this.btnSci6.Text = "6";
+            this.btnSci6.UseVisualStyleBackColor = true;
             // 
-            // button19
+            // btnSciMul
             // 
-            this.button19.Location = new System.Drawing.Point(262, 180);
-            this.button19.Name = "button19";
-            this.button19.Size = new System.Drawing.Size(60, 52);
-            this.button19.TabIndex = 19;
-            this.button19.Text = "sin";
-            this.button19.UseVisualStyleBackColor = true;
+            this.btnSciMul.Location = new System.Drawing.Point(262, 180);
+            this.btnSciMul.Name = "btnSciMul";
+            this.btnSciMul.Size = new System.Drawing.Size(60, 52);
+            this.btnSciMul.TabIndex = 19;
+            this.btnSciMul.Text = "*";
+            this.btnSciMul.UseVisualStyleBackColor = true;
             // 
             // button20
             // 
@@ -868,11 +868,11 @@
         private System.Windows.Forms.Button button22;
         private System.Windows.Forms.Button button21;
         private System.Windows.Forms.Button button20;
-        private System.Windows.Forms.Button button19;
-        private System.Windows.Forms.Button button18;
-        private System.Windows.Forms.Button button17;
-        private System.Windows.Forms.Button button16;
-        private System.Windows.Forms.Button button15;
+        private System.Windows.Forms.Button btnSciMul;
+        private System.Windows.Forms.Button btnSci6;
+        private System.Windows.Forms.Button btnSci10Pow;
+        private System.Windows.Forms.Button btnSci4;
+        private System.Windows.Forms.Button btnSci5;
         private System.Windows.Forms.Button btnSciPow;
         private System.Windows.Forms.Button btnSci7;
         private System.Windows.Forms.Button btnSciDiv;
