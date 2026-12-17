@@ -633,7 +633,7 @@ namespace calculator
             {
                 long secondNumber = Convert.ToInt64(txtDisplay.Text, currentBase);
                 long result = 0;
-
+                
                 switch (progOperator)
                 {
                     case "+": result = progFirstNumber + secondNumber; break;

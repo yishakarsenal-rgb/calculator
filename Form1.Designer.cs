@@ -249,6 +249,7 @@
             this.panelProgrammer.Name = "panelProgrammer";
             this.panelProgrammer.Size = new System.Drawing.Size(322, 375);
             this.panelProgrammer.TabIndex = 4;
+            this.panelProgrammer.Visible = false;
             // 
             // panelScientific
             // 
