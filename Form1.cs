@@ -10,7 +10,7 @@ namespace calculator
         private bool isNewEntry = true;
         private long progFirstNumber = 0;
         private string progOperator = "";
-        private int currentBase = 10; // 16 = HEX, 10 = DEC, 8 = OCT, 2 = BIN
+        private int currentBase = 10; 
         private bool isProgNewEntry = true;
         public Form1()
         {
