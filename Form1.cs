@@ -86,7 +86,7 @@ namespace calculator
             AppendDigit("9"); 
         }
 
-        // Operators
+        
         private void btnAdd_Click(object sender, EventArgs e) { SetOperator("+"); }
         private void btnSubtract_Click(object sender, EventArgs e) { SetOperator("-"); }
         private void btnMultiply_Click(object sender, EventArgs e) { SetOperator("*"); }
