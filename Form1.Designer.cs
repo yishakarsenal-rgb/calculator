@@ -37,6 +37,36 @@
             this.btnNavStandard = new System.Windows.Forms.Button();
             this.panelProgrammer = new System.Windows.Forms.Panel();
             this.panelScientific = new System.Windows.Forms.Panel();
+            this.button29 = new System.Windows.Forms.Button();
+            this.button28 = new System.Windows.Forms.Button();
+            this.button27 = new System.Windows.Forms.Button();
+            this.button26 = new System.Windows.Forms.Button();
+            this.button25 = new System.Windows.Forms.Button();
+            this.btnSciLog = new System.Windows.Forms.Button();
+            this.btnSci1 = new System.Windows.Forms.Button();
+            this.btnSci2 = new System.Windows.Forms.Button();
+            this.btnSciSub = new System.Windows.Forms.Button();
+            this.btnSci3 = new System.Windows.Forms.Button();
+            this.btnSciMul = new System.Windows.Forms.Button();
+            this.btnSci6 = new System.Windows.Forms.Button();
+            this.btnSci10Pow = new System.Windows.Forms.Button();
+            this.btnSci4 = new System.Windows.Forms.Button();
+            this.btnSci5 = new System.Windows.Forms.Button();
+            this.btnSciPow = new System.Windows.Forms.Button();
+            this.btnSci7 = new System.Windows.Forms.Button();
+            this.btnSciDiv = new System.Windows.Forms.Button();
+            this.btnSci9 = new System.Windows.Forms.Button();
+            this.btnSci8 = new System.Windows.Forms.Button();
+            this.btnSciPi = new System.Windows.Forms.Button();
+            this.btnSciE = new System.Windows.Forms.Button();
+            this.btnSciAbs = new System.Windows.Forms.Button();
+            this.btnSciFact = new System.Windows.Forms.Button();
+            this.btnSciMod = new System.Windows.Forms.Button();
+            this.btnSciCos = new System.Windows.Forms.Button();
+            this.btnSciTan = new System.Windows.Forms.Button();
+            this.btnSciClear = new System.Windows.Forms.Button();
+            this.btnSciBack = new System.Windows.Forms.Button();
+            this.btnSciSin = new System.Windows.Forms.Button();
             this.panelStandard = new System.Windows.Forms.Panel();
             this.btnPlusMinus = new System.Windows.Forms.Button();
             this.btn0 = new System.Windows.Forms.Button();
@@ -62,36 +92,6 @@
             this.btnClear = new System.Windows.Forms.Button();
             this.btnCE = new System.Windows.Forms.Button();
             this.btnPercent = new System.Windows.Forms.Button();
-            this.btnSciSin = new System.Windows.Forms.Button();
-            this.btnSciBack = new System.Windows.Forms.Button();
-            this.btnSciClear = new System.Windows.Forms.Button();
-            this.btnSciTan = new System.Windows.Forms.Button();
-            this.btnSciCos = new System.Windows.Forms.Button();
-            this.btnSciMod = new System.Windows.Forms.Button();
-            this.btnSciFact = new System.Windows.Forms.Button();
-            this.btnSciAbs = new System.Windows.Forms.Button();
-            this.btnSciE = new System.Windows.Forms.Button();
-            this.btnSciPi = new System.Windows.Forms.Button();
-            this.btnSci8 = new System.Windows.Forms.Button();
-            this.btnSci9 = new System.Windows.Forms.Button();
-            this.btnSciDiv = new System.Windows.Forms.Button();
-            this.btnSci7 = new System.Windows.Forms.Button();
-            this.btnSciPow = new System.Windows.Forms.Button();
-            this.btnSci5 = new System.Windows.Forms.Button();
-            this.btnSci4 = new System.Windows.Forms.Button();
-            this.btnSci10Pow = new System.Windows.Forms.Button();
-            this.btnSci6 = new System.Windows.Forms.Button();
-            this.btnSciMul = new System.Windows.Forms.Button();
-            this.button20 = new System.Windows.Forms.Button();
-            this.button21 = new System.Windows.Forms.Button();
-            this.button22 = new System.Windows.Forms.Button();
-            this.button23 = new System.Windows.Forms.Button();
-            this.button24 = new System.Windows.Forms.Button();
-            this.button25 = new System.Windows.Forms.Button();
-            this.button26 = new System.Windows.Forms.Button();
-            this.button27 = new System.Windows.Forms.Button();
-            this.button28 = new System.Windows.Forms.Button();
-            this.button29 = new System.Windows.Forms.Button();
             this.panelMenu.SuspendLayout();
             this.panelScientific.SuspendLayout();
             this.panelStandard.SuspendLayout();
@@ -191,11 +191,11 @@
             this.panelScientific.Controls.Add(this.button27);
             this.panelScientific.Controls.Add(this.button26);
             this.panelScientific.Controls.Add(this.button25);
-            this.panelScientific.Controls.Add(this.button24);
-            this.panelScientific.Controls.Add(this.button23);
-            this.panelScientific.Controls.Add(this.button22);
-            this.panelScientific.Controls.Add(this.button21);
-            this.panelScientific.Controls.Add(this.button20);
+            this.panelScientific.Controls.Add(this.btnSciLog);
+            this.panelScientific.Controls.Add(this.btnSci1);
+            this.panelScientific.Controls.Add(this.btnSci2);
+            this.panelScientific.Controls.Add(this.btnSciSub);
+            this.panelScientific.Controls.Add(this.btnSci3);
             this.panelScientific.Controls.Add(this.btnSciMul);
             this.panelScientific.Controls.Add(this.btnSci6);
             this.panelScientific.Controls.Add(this.btnSci10Pow);
@@ -220,6 +220,277 @@
             this.panelScientific.Name = "panelScientific";
             this.panelScientific.Size = new System.Drawing.Size(322, 345);
             this.panelScientific.TabIndex = 5;
+            // 
+            // button29
+            // 
+            this.button29.Location = new System.Drawing.Point(4, 290);
+            this.button29.Name = "button29";
+            this.button29.Size = new System.Drawing.Size(60, 52);
+            this.button29.TabIndex = 29;
+            this.button29.Text = "sin";
+            this.button29.UseVisualStyleBackColor = true;
+            // 
+            // button28
+            // 
+            this.button28.Location = new System.Drawing.Point(70, 290);
+            this.button28.Name = "button28";
+            this.button28.Size = new System.Drawing.Size(60, 52);
+            this.button28.TabIndex = 28;
+            this.button28.Text = "sin";
+            this.button28.UseVisualStyleBackColor = true;
+            // 
+            // button27
+            // 
+            this.button27.Location = new System.Drawing.Point(259, 290);
+            this.button27.Name = "button27";
+            this.button27.Size = new System.Drawing.Size(60, 52);
+            this.button27.TabIndex = 27;
+            this.button27.Text = "sin";
+            this.button27.UseVisualStyleBackColor = true;
+            // 
+            // button26
+            // 
+            this.button26.Location = new System.Drawing.Point(197, 290);
+            this.button26.Name = "button26";
+            this.button26.Size = new System.Drawing.Size(60, 52);
+            this.button26.TabIndex = 26;
+            this.button26.Text = "sin";
+            this.button26.UseVisualStyleBackColor = true;
+            // 
+            // button25
+            // 
+            this.button25.Location = new System.Drawing.Point(136, 290);
+            this.button25.Name = "button25";
+            this.button25.Size = new System.Drawing.Size(60, 52);
+            this.button25.TabIndex = 25;
+            this.button25.Text = "sin";
+            this.button25.UseVisualStyleBackColor = true;
+            // 
+            // btnSciLog
+            // 
+            this.btnSciLog.Location = new System.Drawing.Point(4, 235);
+            this.btnSciLog.Name = "btnSciLog";
+            this.btnSciLog.Size = new System.Drawing.Size(60, 52);
+            this.btnSciLog.TabIndex = 24;
+            this.btnSciLog.Text = "log";
+            this.btnSciLog.UseVisualStyleBackColor = true;
+            // 
+            // btnSci1
+            // 
+            this.btnSci1.Location = new System.Drawing.Point(69, 235);
+            this.btnSci1.Name = "btnSci1";
+            this.btnSci1.Size = new System.Drawing.Size(60, 52);
+            this.btnSci1.TabIndex = 23;
+            this.btnSci1.Text = "1";
+            this.btnSci1.UseVisualStyleBackColor = true;
+            // 
+            // btnSci2
+            // 
+            this.btnSci2.Location = new System.Drawing.Point(136, 235);
+            this.btnSci2.Name = "btnSci2";
+            this.btnSci2.Size = new System.Drawing.Size(60, 52);
+            this.btnSci2.TabIndex = 22;
+            this.btnSci2.Text = "2";
+            this.btnSci2.UseVisualStyleBackColor = true;
+            // 
+            // btnSciSub
+            // 
+            this.btnSciSub.Location = new System.Drawing.Point(260, 235);
+            this.btnSciSub.Name = "btnSciSub";
+            this.btnSciSub.Size = new System.Drawing.Size(60, 52);
+            this.btnSciSub.TabIndex = 21;
+            this.btnSciSub.Text = "-";
+            this.btnSciSub.UseVisualStyleBackColor = true;
+            // 
+            // btnSci3
+            // 
+            this.btnSci3.Location = new System.Drawing.Point(197, 235);
+            this.btnSci3.Name = "btnSci3";
+            this.btnSci3.Size = new System.Drawing.Size(60, 52);
+            this.btnSci3.TabIndex = 20;
+            this.btnSci3.Text = "3";
+            this.btnSci3.UseVisualStyleBackColor = true;
+            // 
+            // btnSciMul
+            // 
+            this.btnSciMul.Location = new System.Drawing.Point(262, 180);
+            this.btnSciMul.Name = "btnSciMul";
+            this.btnSciMul.Size = new System.Drawing.Size(60, 52);
+            this.btnSciMul.TabIndex = 19;
+            this.btnSciMul.Text = "*";
+            this.btnSciMul.UseVisualStyleBackColor = true;
+            // 
+            // btnSci6
+            // 
+            this.btnSci6.Location = new System.Drawing.Point(197, 180);
+            this.btnSci6.Name = "btnSci6";
+            this.btnSci6.Size = new System.Drawing.Size(60, 52);
+            this.btnSci6.TabIndex = 18;
+            this.btnSci6.Text = "6";
+            this.btnSci6.UseVisualStyleBackColor = true;
+            // 
+            // btnSci10Pow
+            // 
+            this.btnSci10Pow.Location = new System.Drawing.Point(4, 180);
+            this.btnSci10Pow.Name = "btnSci10Pow";
+            this.btnSci10Pow.Size = new System.Drawing.Size(60, 52);
+            this.btnSci10Pow.TabIndex = 17;
+            this.btnSci10Pow.Text = "10ˣ";
+            this.btnSci10Pow.UseVisualStyleBackColor = true;
+            // 
+            // btnSci4
+            // 
+            this.btnSci4.Location = new System.Drawing.Point(70, 180);
+            this.btnSci4.Name = "btnSci4";
+            this.btnSci4.Size = new System.Drawing.Size(60, 52);
+            this.btnSci4.TabIndex = 16;
+            this.btnSci4.Text = "4";
+            this.btnSci4.UseVisualStyleBackColor = true;
+            // 
+            // btnSci5
+            // 
+            this.btnSci5.Location = new System.Drawing.Point(136, 180);
+            this.btnSci5.Name = "btnSci5";
+            this.btnSci5.Size = new System.Drawing.Size(60, 52);
+            this.btnSci5.TabIndex = 15;
+            this.btnSci5.Text = "5";
+            this.btnSci5.UseVisualStyleBackColor = true;
+            // 
+            // btnSciPow
+            // 
+            this.btnSciPow.Location = new System.Drawing.Point(4, 122);
+            this.btnSciPow.Name = "btnSciPow";
+            this.btnSciPow.Size = new System.Drawing.Size(60, 52);
+            this.btnSciPow.TabIndex = 14;
+            this.btnSciPow.Text = "xʸ";
+            this.btnSciPow.UseVisualStyleBackColor = true;
+            // 
+            // btnSci7
+            // 
+            this.btnSci7.Location = new System.Drawing.Point(69, 122);
+            this.btnSci7.Name = "btnSci7";
+            this.btnSci7.Size = new System.Drawing.Size(60, 52);
+            this.btnSci7.TabIndex = 13;
+            this.btnSci7.Text = "7";
+            this.btnSci7.UseVisualStyleBackColor = true;
+            // 
+            // btnSciDiv
+            // 
+            this.btnSciDiv.Location = new System.Drawing.Point(260, 122);
+            this.btnSciDiv.Name = "btnSciDiv";
+            this.btnSciDiv.Size = new System.Drawing.Size(60, 52);
+            this.btnSciDiv.TabIndex = 12;
+            this.btnSciDiv.Text = "/";
+            this.btnSciDiv.UseVisualStyleBackColor = true;
+            // 
+            // btnSci9
+            // 
+            this.btnSci9.Location = new System.Drawing.Point(197, 122);
+            this.btnSci9.Name = "btnSci9";
+            this.btnSci9.Size = new System.Drawing.Size(60, 52);
+            this.btnSci9.TabIndex = 11;
+            this.btnSci9.Text = "9";
+            this.btnSci9.UseVisualStyleBackColor = true;
+            // 
+            // btnSci8
+            // 
+            this.btnSci8.Location = new System.Drawing.Point(131, 122);
+            this.btnSci8.Name = "btnSci8";
+            this.btnSci8.Size = new System.Drawing.Size(60, 52);
+            this.btnSci8.TabIndex = 10;
+            this.btnSci8.Text = "8";
+            this.btnSci8.UseVisualStyleBackColor = true;
+            // 
+            // btnSciPi
+            // 
+            this.btnSciPi.Location = new System.Drawing.Point(4, 64);
+            this.btnSciPi.Name = "btnSciPi";
+            this.btnSciPi.Size = new System.Drawing.Size(60, 52);
+            this.btnSciPi.TabIndex = 9;
+            this.btnSciPi.Text = "π";
+            this.btnSciPi.UseVisualStyleBackColor = true;
+            // 
+            // btnSciE
+            // 
+            this.btnSciE.Location = new System.Drawing.Point(70, 64);
+            this.btnSciE.Name = "btnSciE";
+            this.btnSciE.Size = new System.Drawing.Size(60, 52);
+            this.btnSciE.TabIndex = 8;
+            this.btnSciE.Text = "e";
+            this.btnSciE.UseVisualStyleBackColor = true;
+            // 
+            // btnSciAbs
+            // 
+            this.btnSciAbs.Location = new System.Drawing.Point(131, 64);
+            this.btnSciAbs.Name = "btnSciAbs";
+            this.btnSciAbs.Size = new System.Drawing.Size(60, 52);
+            this.btnSciAbs.TabIndex = 7;
+            this.btnSciAbs.Text = "|x|";
+            this.btnSciAbs.UseVisualStyleBackColor = true;
+            // 
+            // btnSciFact
+            // 
+            this.btnSciFact.Location = new System.Drawing.Point(197, 64);
+            this.btnSciFact.Name = "btnSciFact";
+            this.btnSciFact.Size = new System.Drawing.Size(60, 52);
+            this.btnSciFact.TabIndex = 6;
+            this.btnSciFact.Text = "n!";
+            this.btnSciFact.UseVisualStyleBackColor = true;
+            // 
+            // btnSciMod
+            // 
+            this.btnSciMod.Location = new System.Drawing.Point(260, 64);
+            this.btnSciMod.Name = "btnSciMod";
+            this.btnSciMod.Size = new System.Drawing.Size(60, 52);
+            this.btnSciMod.TabIndex = 5;
+            this.btnSciMod.Text = "mod";
+            this.btnSciMod.UseVisualStyleBackColor = true;
+            // 
+            // btnSciCos
+            // 
+            this.btnSciCos.Location = new System.Drawing.Point(69, 6);
+            this.btnSciCos.Name = "btnSciCos";
+            this.btnSciCos.Size = new System.Drawing.Size(60, 52);
+            this.btnSciCos.TabIndex = 4;
+            this.btnSciCos.Text = "cos";
+            this.btnSciCos.UseVisualStyleBackColor = true;
+            this.btnSciCos.Click += new System.EventHandler(this.button4_Click);
+            // 
+            // btnSciTan
+            // 
+            this.btnSciTan.Location = new System.Drawing.Point(131, 6);
+            this.btnSciTan.Name = "btnSciTan";
+            this.btnSciTan.Size = new System.Drawing.Size(60, 52);
+            this.btnSciTan.TabIndex = 3;
+            this.btnSciTan.Text = "tan";
+            this.btnSciTan.UseVisualStyleBackColor = true;
+            // 
+            // btnSciClear
+            // 
+            this.btnSciClear.Location = new System.Drawing.Point(197, 6);
+            this.btnSciClear.Name = "btnSciClear";
+            this.btnSciClear.Size = new System.Drawing.Size(60, 52);
+            this.btnSciClear.TabIndex = 2;
+            this.btnSciClear.Text = "C";
+            this.btnSciClear.UseVisualStyleBackColor = true;
+            // 
+            // btnSciBack
+            // 
+            this.btnSciBack.Location = new System.Drawing.Point(260, 6);
+            this.btnSciBack.Name = "btnSciBack";
+            this.btnSciBack.Size = new System.Drawing.Size(60, 52);
+            this.btnSciBack.TabIndex = 1;
+            this.btnSciBack.Text = "⌫";
+            this.btnSciBack.UseVisualStyleBackColor = true;
+            // 
+            // btnSciSin
+            // 
+            this.btnSciSin.Location = new System.Drawing.Point(3, 6);
+            this.btnSciSin.Name = "btnSciSin";
+            this.btnSciSin.Size = new System.Drawing.Size(60, 52);
+            this.btnSciSin.TabIndex = 0;
+            this.btnSciSin.Text = "sin";
+            this.btnSciSin.UseVisualStyleBackColor = true;
             // 
             // panelStandard
             // 
@@ -516,277 +787,6 @@
             this.btnPercent.UseVisualStyleBackColor = true;
             this.btnPercent.Click += new System.EventHandler(this.btnPercent_Click);
             // 
-            // btnSciSin
-            // 
-            this.btnSciSin.Location = new System.Drawing.Point(3, 6);
-            this.btnSciSin.Name = "btnSciSin";
-            this.btnSciSin.Size = new System.Drawing.Size(60, 52);
-            this.btnSciSin.TabIndex = 0;
-            this.btnSciSin.Text = "sin";
-            this.btnSciSin.UseVisualStyleBackColor = true;
-            // 
-            // btnSciBack
-            // 
-            this.btnSciBack.Location = new System.Drawing.Point(260, 6);
-            this.btnSciBack.Name = "btnSciBack";
-            this.btnSciBack.Size = new System.Drawing.Size(60, 52);
-            this.btnSciBack.TabIndex = 1;
-            this.btnSciBack.Text = "⌫";
-            this.btnSciBack.UseVisualStyleBackColor = true;
-            // 
-            // btnSciClear
-            // 
-            this.btnSciClear.Location = new System.Drawing.Point(197, 6);
-            this.btnSciClear.Name = "btnSciClear";
-            this.btnSciClear.Size = new System.Drawing.Size(60, 52);
-            this.btnSciClear.TabIndex = 2;
-            this.btnSciClear.Text = "C";
-            this.btnSciClear.UseVisualStyleBackColor = true;
-            // 
-            // btnSciTan
-            // 
-            this.btnSciTan.Location = new System.Drawing.Point(131, 6);
-            this.btnSciTan.Name = "btnSciTan";
-            this.btnSciTan.Size = new System.Drawing.Size(60, 52);
-            this.btnSciTan.TabIndex = 3;
-            this.btnSciTan.Text = "tan";
-            this.btnSciTan.UseVisualStyleBackColor = true;
-            // 
-            // btnSciCos
-            // 
-            this.btnSciCos.Location = new System.Drawing.Point(69, 6);
-            this.btnSciCos.Name = "btnSciCos";
-            this.btnSciCos.Size = new System.Drawing.Size(60, 52);
-            this.btnSciCos.TabIndex = 4;
-            this.btnSciCos.Text = "cos";
-            this.btnSciCos.UseVisualStyleBackColor = true;
-            this.btnSciCos.Click += new System.EventHandler(this.button4_Click);
-            // 
-            // btnSciMod
-            // 
-            this.btnSciMod.Location = new System.Drawing.Point(260, 64);
-            this.btnSciMod.Name = "btnSciMod";
-            this.btnSciMod.Size = new System.Drawing.Size(60, 52);
-            this.btnSciMod.TabIndex = 5;
-            this.btnSciMod.Text = "mod";
-            this.btnSciMod.UseVisualStyleBackColor = true;
-            // 
-            // btnSciFact
-            // 
-            this.btnSciFact.Location = new System.Drawing.Point(197, 64);
-            this.btnSciFact.Name = "btnSciFact";
-            this.btnSciFact.Size = new System.Drawing.Size(60, 52);
-            this.btnSciFact.TabIndex = 6;
-            this.btnSciFact.Text = "n!";
-            this.btnSciFact.UseVisualStyleBackColor = true;
-            // 
-            // btnSciAbs
-            // 
-            this.btnSciAbs.Location = new System.Drawing.Point(131, 64);
-            this.btnSciAbs.Name = "btnSciAbs";
-            this.btnSciAbs.Size = new System.Drawing.Size(60, 52);
-            this.btnSciAbs.TabIndex = 7;
-            this.btnSciAbs.Text = "|x|";
-            this.btnSciAbs.UseVisualStyleBackColor = true;
-            // 
-            // btnSciE
-            // 
-            this.btnSciE.Location = new System.Drawing.Point(70, 64);
-            this.btnSciE.Name = "btnSciE";
-            this.btnSciE.Size = new System.Drawing.Size(60, 52);
-            this.btnSciE.TabIndex = 8;
-            this.btnSciE.Text = "e";
-            this.btnSciE.UseVisualStyleBackColor = true;
-            // 
-            // btnSciPi
-            // 
-            this.btnSciPi.Location = new System.Drawing.Point(4, 64);
-            this.btnSciPi.Name = "btnSciPi";
-            this.btnSciPi.Size = new System.Drawing.Size(60, 52);
-            this.btnSciPi.TabIndex = 9;
-            this.btnSciPi.Text = "π";
-            this.btnSciPi.UseVisualStyleBackColor = true;
-            // 
-            // btnSci8
-            // 
-            this.btnSci8.Location = new System.Drawing.Point(131, 122);
-            this.btnSci8.Name = "btnSci8";
-            this.btnSci8.Size = new System.Drawing.Size(60, 52);
-            this.btnSci8.TabIndex = 10;
-            this.btnSci8.Text = "8";
-            this.btnSci8.UseVisualStyleBackColor = true;
-            // 
-            // btnSci9
-            // 
-            this.btnSci9.Location = new System.Drawing.Point(197, 122);
-            this.btnSci9.Name = "btnSci9";
-            this.btnSci9.Size = new System.Drawing.Size(60, 52);
-            this.btnSci9.TabIndex = 11;
-            this.btnSci9.Text = "9";
-            this.btnSci9.UseVisualStyleBackColor = true;
-            // 
-            // btnSciDiv
-            // 
-            this.btnSciDiv.Location = new System.Drawing.Point(260, 122);
-            this.btnSciDiv.Name = "btnSciDiv";
-            this.btnSciDiv.Size = new System.Drawing.Size(60, 52);
-            this.btnSciDiv.TabIndex = 12;
-            this.btnSciDiv.Text = "/";
-            this.btnSciDiv.UseVisualStyleBackColor = true;
-            // 
-            // btnSci7
-            // 
-            this.btnSci7.Location = new System.Drawing.Point(69, 122);
-            this.btnSci7.Name = "btnSci7";
-            this.btnSci7.Size = new System.Drawing.Size(60, 52);
-            this.btnSci7.TabIndex = 13;
-            this.btnSci7.Text = "7";
-            this.btnSci7.UseVisualStyleBackColor = true;
-            // 
-            // btnSciPow
-            // 
-            this.btnSciPow.Location = new System.Drawing.Point(4, 122);
-            this.btnSciPow.Name = "btnSciPow";
-            this.btnSciPow.Size = new System.Drawing.Size(60, 52);
-            this.btnSciPow.TabIndex = 14;
-            this.btnSciPow.Text = "xʸ";
-            this.btnSciPow.UseVisualStyleBackColor = true;
-            // 
-            // btnSci5
-            // 
-            this.btnSci5.Location = new System.Drawing.Point(136, 180);
-            this.btnSci5.Name = "btnSci5";
-            this.btnSci5.Size = new System.Drawing.Size(60, 52);
-            this.btnSci5.TabIndex = 15;
-            this.btnSci5.Text = "5";
-            this.btnSci5.UseVisualStyleBackColor = true;
-            // 
-            // btnSci4
-            // 
-            this.btnSci4.Location = new System.Drawing.Point(70, 180);
-            this.btnSci4.Name = "btnSci4";
-            this.btnSci4.Size = new System.Drawing.Size(60, 52);
-            this.btnSci4.TabIndex = 16;
-            this.btnSci4.Text = "4";
-            this.btnSci4.UseVisualStyleBackColor = true;
-            // 
-            // btnSci10Pow
-            // 
-            this.btnSci10Pow.Location = new System.Drawing.Point(4, 180);
-            this.btnSci10Pow.Name = "btnSci10Pow";
-            this.btnSci10Pow.Size = new System.Drawing.Size(60, 52);
-            this.btnSci10Pow.TabIndex = 17;
-            this.btnSci10Pow.Text = "10ˣ";
-            this.btnSci10Pow.UseVisualStyleBackColor = true;
-            // 
-            // btnSci6
-            // 
-            this.btnSci6.Location = new System.Drawing.Point(197, 180);
-            this.btnSci6.Name = "btnSci6";
-            this.btnSci6.Size = new System.Drawing.Size(60, 52);
-            this.btnSci6.TabIndex = 18;
-            this.btnSci6.Text = "6";
-            this.btnSci6.UseVisualStyleBackColor = true;
-            // 
-            // btnSciMul
-            // 
-            this.btnSciMul.Location = new System.Drawing.Point(262, 180);
-            this.btnSciMul.Name = "btnSciMul";
-            this.btnSciMul.Size = new System.Drawing.Size(60, 52);
-            this.btnSciMul.TabIndex = 19;
-            this.btnSciMul.Text = "*";
-            this.btnSciMul.UseVisualStyleBackColor = true;
-            // 
-            // button20
-            // 
-            this.button20.Location = new System.Drawing.Point(197, 235);
-            this.button20.Name = "button20";
-            this.button20.Size = new System.Drawing.Size(60, 52);
-            this.button20.TabIndex = 20;
-            this.button20.Text = "sin";
-            this.button20.UseVisualStyleBackColor = true;
-            // 
-            // button21
-            // 
-            this.button21.Location = new System.Drawing.Point(260, 235);
-            this.button21.Name = "button21";
-            this.button21.Size = new System.Drawing.Size(60, 52);
-            this.button21.TabIndex = 21;
-            this.button21.Text = "sin";
-            this.button21.UseVisualStyleBackColor = true;
-            // 
-            // button22
-            // 
-            this.button22.Location = new System.Drawing.Point(136, 235);
-            this.button22.Name = "button22";
-            this.button22.Size = new System.Drawing.Size(60, 52);
-            this.button22.TabIndex = 22;
-            this.button22.Text = "sin";
-            this.button22.UseVisualStyleBackColor = true;
-            // 
-            // button23
-            // 
-            this.button23.Location = new System.Drawing.Point(69, 235);
-            this.button23.Name = "button23";
-            this.button23.Size = new System.Drawing.Size(60, 52);
-            this.button23.TabIndex = 23;
-            this.button23.Text = "sin";
-            this.button23.UseVisualStyleBackColor = true;
-            // 
-            // button24
-            // 
-            this.button24.Location = new System.Drawing.Point(4, 235);
-            this.button24.Name = "button24";
-            this.button24.Size = new System.Drawing.Size(60, 52);
-            this.button24.TabIndex = 24;
-            this.button24.Text = "sin";
-            this.button24.UseVisualStyleBackColor = true;
-            // 
-            // button25
-            // 
-            this.button25.Location = new System.Drawing.Point(136, 290);
-            this.button25.Name = "button25";
-            this.button25.Size = new System.Drawing.Size(60, 52);
-            this.button25.TabIndex = 25;
-            this.button25.Text = "sin";
-            this.button25.UseVisualStyleBackColor = true;
-            // 
-            // button26
-            // 
-            this.button26.Location = new System.Drawing.Point(197, 290);
-            this.button26.Name = "button26";
-            this.button26.Size = new System.Drawing.Size(60, 52);
-            this.button26.TabIndex = 26;
-            this.button26.Text = "sin";
-            this.button26.UseVisualStyleBackColor = true;
-            // 
-            // button27
-            // 
-            this.button27.Location = new System.Drawing.Point(259, 290);
-            this.button27.Name = "button27";
-            this.button27.Size = new System.Drawing.Size(60, 52);
-            this.button27.TabIndex = 27;
-            this.button27.Text = "sin";
-            this.button27.UseVisualStyleBackColor = true;
-            // 
-            // button28
-            // 
-            this.button28.Location = new System.Drawing.Point(70, 290);
-            this.button28.Name = "button28";
-            this.button28.Size = new System.Drawing.Size(60, 52);
-            this.button28.TabIndex = 28;
-            this.button28.Text = "sin";
-            this.button28.UseVisualStyleBackColor = true;
-            // 
-            // button29
-            // 
-            this.button29.Location = new System.Drawing.Point(4, 290);
-            this.button29.Name = "button29";
-            this.button29.Size = new System.Drawing.Size(60, 52);
-            this.button29.TabIndex = 29;
-            this.button29.Text = "sin";
-            this.button29.UseVisualStyleBackColor = true;
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -863,11 +863,11 @@
         private System.Windows.Forms.Button button27;
         private System.Windows.Forms.Button button26;
         private System.Windows.Forms.Button button25;
-        private System.Windows.Forms.Button button24;
-        private System.Windows.Forms.Button button23;
-        private System.Windows.Forms.Button button22;
-        private System.Windows.Forms.Button button21;
-        private System.Windows.Forms.Button button20;
+        private System.Windows.Forms.Button btnSciLog;
+        private System.Windows.Forms.Button btnSci1;
+        private System.Windows.Forms.Button btnSci2;
+        private System.Windows.Forms.Button btnSciSub;
+        private System.Windows.Forms.Button btnSci3;
         private System.Windows.Forms.Button btnSciMul;
         private System.Windows.Forms.Button btnSci6;
         private System.Windows.Forms.Button btnSci10Pow;
