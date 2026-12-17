@@ -87,12 +87,24 @@ namespace calculator
         }
 
         
-        private void btnAdd_Click(object sender, EventArgs e) { SetOperator("+"); }
-        private void btnSubtract_Click(object sender, EventArgs e) { SetOperator("-"); }
-        private void btnMultiply_Click(object sender, EventArgs e) { SetOperator("*"); }
-        private void btnDivide_Click(object sender, EventArgs e) { SetOperator("/"); }
+        private void btnAdd_Click(object sender, EventArgs e) 
+        { 
+            SetOperator("+"); 
+        }
+        private void btnSubtract_Click(object sender, EventArgs e) 
+        { 
+            SetOperator("-"); 
+        }
+        private void btnMultiply_Click(object sender, EventArgs e) 
+        { 
+            SetOperator("*"); 
+        }
+        private void btnDivide_Click(object sender, EventArgs e) 
+        { 
+            SetOperator("/"); 
+        }
 
-        // Decimal
+        
         private void btnDecimal_Click(object sender, EventArgs e)
         {
             if (isNewEntry)
