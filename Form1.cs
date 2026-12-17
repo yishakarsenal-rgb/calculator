@@ -69,9 +69,18 @@ namespace calculator
         { 
             AppendDigit("5"); 
         }
-        private void btn6_Click(object sender, EventArgs e) { AppendDigit("6"); }
-        private void btn7_Click(object sender, EventArgs e) { AppendDigit("7"); }
-        private void btn8_Click(object sender, EventArgs e) { AppendDigit("8"); }
+        private void btn6_Click(object sender, EventArgs e) 
+        { 
+            AppendDigit("6");
+        }
+        private void btn7_Click(object sender, EventArgs e) 
+        { 
+            AppendDigit("7"); 
+        }
+        private void btn8_Click(object sender, EventArgs e) 
+        { 
+            AppendDigit("8"); 
+        }
         private void btn9_Click(object sender, EventArgs e) { AppendDigit("9"); }
 
         // Operators
