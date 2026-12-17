@@ -45,9 +45,18 @@ namespace calculator
         }
 
         
-        private void btn0_Click(object sender, EventArgs e) { AppendDigit("0"); }
-        private void btn1_Click(object sender, EventArgs e) { AppendDigit("1"); }
-        private void btn2_Click(object sender, EventArgs e) { AppendDigit("2"); }
+        private void btn0_Click(object sender, EventArgs e) 
+        { 
+            AppendDigit("0"); 
+        }
+        private void btn1_Click(object sender, EventArgs e) 
+        { 
+            AppendDigit("1"); 
+        }
+        private void btn2_Click(object sender, EventArgs e) 
+        {
+            AppendDigit("2"); 
+        s}
         private void button11_Click(object sender, EventArgs e) { AppendDigit("3"); }
         private void btn4_Click(object sender, EventArgs e) { AppendDigit("4"); }
         private void btn5_Click(object sender, EventArgs e) { AppendDigit("5"); }
