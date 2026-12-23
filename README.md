@@ -1,4 +1,4 @@
-# Multi-Mode Windows Forms Calculator
+# Windows Forms Calculator
 
 ![C#](https://img.shields.io/badge/Language-C%23-239120?logo=csharp&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-Windows%20Forms-512BD4?logo=dotnet&logoColor=white)
@@ -10,6 +10,7 @@ A multi-mode desktop calculator built with **C# and Windows Forms (.NET Framewor
 ---
 
 ## Table of Contents
+
 - [Overview](#overview)
 - [Features](#features)
 - [Architecture](#architecture)
@@ -27,13 +28,14 @@ This project was developed for **Windows Programming (COSC-4021)** at **Unity Un
 
 ## Features
 
-| Mode | Capabilities |
-| :--- | :--- |
-| **Standard** | Basic arithmetic (`+`, `-`, `*`, `/`), percentage (`%`), sign toggle (`+/-`), decimal input, reciprocal (`1/x`), square (`x²`), square root (`√x`), Clear (`C`), Clear Entry (`CE`), and Backspace (`⌫`). |
-| **Scientific** | Full standard arithmetic plus trigonometry in degrees (`sin`, `cos`, `tan`), constants (`π`, `e`), logarithms (`log`, `ln`), powers (`xʸ`, `10ˣ`), modulo (`mod`), absolute value (`|x|`), and factorial (`n!` for `0–20`). |
+| Mode           | Capabilities                                                                                                                                                                                                                                                 |
+| :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | ---------------------------------- |
+| **Standard**   | Basic arithmetic (`+`, `-`, `*`, `/`), percentage (`%`), sign toggle (`+/-`), decimal input, reciprocal (`1/x`), square (`x²`), square root (`√x`), Clear (`C`), Clear Entry (`CE`), and Backspace (`⌫`).                                                    |
+| **Scientific** | Full standard arithmetic plus trigonometry in degrees (`sin`, `cos`, `tan`), constants (`π`, `e`), logarithms (`log`, `ln`), powers (`xʸ`, `10ˣ`), modulo (`mod`), absolute value (`                                                                         | x   | `), and factorial (`n!`for`0–20`). |
 | **Programmer** | Live synchronized base readouts (**HEX**, **DEC**, **OCT**, **BIN**), dynamic key enabling/disabling per active radix, integer arithmetic (`+`, `-`), bitwise logic (`AND`, `OR`, `XOR`), and bit shifts (`<<`, `>>`) using 64-bit (`long`) signed integers. |
 
 ### Error Handling & Validation
+
 - Guards against division by zero, negative square roots, invalid logarithmic inputs, and factorial inputs outside `0–20`.
 - Catches 64-bit integer overflow and invalid format conversions with user-friendly `MessageBox` alerts instead of crashing.
 - Automatically resets state cleanly when switching modes via the navigation menu.
@@ -51,10 +53,12 @@ This project was developed for **Windows Programming (COSC-4021)** at **Unity Un
 ## Getting Started
 
 ### Prerequisites
+
 - **Windows** operating system
 - **Visual Studio** (2019 or 2022) with the **.NET desktop development** workload installed
 
 ### Installation & Running
+
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/yishakarsenal-rgb/calculator.git
