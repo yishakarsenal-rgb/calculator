@@ -1227,9 +1227,9 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(342, 532);
+            this.Controls.Add(this.panelStandard);
             this.Controls.Add(this.panelProgrammer);
             this.Controls.Add(this.panelScientific);
-            this.Controls.Add(this.panelStandard);
             this.Controls.Add(this.panelMenu);
             this.Controls.Add(this.txtDisplay);
             this.Controls.Add(this.lblMode);
