@@ -154,7 +154,6 @@ namespace calculator
             currentOperator = "";
             isNewEntry = true;
         }
-
         private void btnCE_Click(object sender, EventArgs e)
         {
             txtDisplay.Text = "0";
