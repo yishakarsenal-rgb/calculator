@@ -42,9 +42,7 @@ namespace calculator
                 currentOperator = op;
                 isNewEntry = true;
             }
-        }
-
-        
+        }        
         private void btn0_Click(object sender, EventArgs e) 
         { 
             AppendDigit("0"); 
