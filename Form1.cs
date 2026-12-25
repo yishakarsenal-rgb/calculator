@@ -147,7 +147,6 @@ namespace calculator
                 isNewEntry = true;
             }
         }
-
         private void btnClear_Click(object sender, EventArgs e)
         {
             txtDisplay.Text = "0";
