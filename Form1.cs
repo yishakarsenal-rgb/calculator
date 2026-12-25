@@ -159,7 +159,6 @@ namespace calculator
             txtDisplay.Text = "0";
             isNewEntry = true;
         }
-
         private void btnBackspace_Click(object sender, EventArgs e)
         {
             if (txtDisplay.Text.Length > 1)
