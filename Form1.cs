@@ -171,7 +171,6 @@ namespace calculator
                 isNewEntry = true;
             }
         }
-
         private void btnPercent_Click(object sender, EventArgs e)
         {
             if (double.TryParse(txtDisplay.Text, out double num))
