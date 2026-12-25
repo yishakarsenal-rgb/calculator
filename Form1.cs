@@ -20,7 +20,6 @@ namespace calculator
         private void Form1_Load(object sender, EventArgs e)
         {
         }
-
         private void AppendDigit(string digit)
         {
             if (isNewEntry || txtDisplay.Text == "0")
