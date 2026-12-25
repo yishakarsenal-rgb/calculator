@@ -260,7 +260,6 @@ namespace calculator
             progOperator = "";
             SetProgrammerBase(10);
         }
-
         private void button4_Click(object sender, EventArgs e)
         {
             if (double.TryParse(txtDisplay.Text, out double deg))
