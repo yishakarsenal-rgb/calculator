@@ -199,7 +199,6 @@ namespace calculator
                 isNewEntry = true;
             }
         }
-
         private void btnSquare_Click(object sender, EventArgs e)
         {
             if (double.TryParse(txtDisplay.Text, out double num))
