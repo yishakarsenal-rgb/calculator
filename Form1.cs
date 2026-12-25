@@ -84,9 +84,7 @@ namespace calculator
         private void btn9_Click(object sender, EventArgs e) 
         { 
             AppendDigit("9"); 
-        }
-
-        
+        }       
         private void btnAdd_Click(object sender, EventArgs e) 
         { 
             SetOperator("+"); 
