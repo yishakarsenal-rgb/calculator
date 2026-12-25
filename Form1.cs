@@ -33,7 +33,6 @@ namespace calculator
                 txtDisplay.Text += digit;
             }
         }
-
         private void SetOperator(string op)
         {
             if (double.TryParse(txtDisplay.Text, out double num))
