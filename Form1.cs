@@ -228,7 +228,6 @@ namespace calculator
                 panelMenu.BringToFront();
             }
         }
-
         private void btnNavStandard_Click(object sender, EventArgs e)
         {
             lblMode.Text = "Standard";
