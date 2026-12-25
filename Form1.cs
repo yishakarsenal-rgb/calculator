@@ -186,7 +186,6 @@ namespace calculator
                 txtDisplay.Text = (-num).ToString();
             }
         }
-
         private void btnReciprocal_Click(object sender, EventArgs e)
         {
             if (double.TryParse(txtDisplay.Text, out double num))
