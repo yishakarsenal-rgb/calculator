@@ -117,8 +117,6 @@ namespace calculator
                 txtDisplay.Text += ".";
             }
         }
-
-        
         private void btnEquals_Click(object sender, EventArgs e)
         {
             try
