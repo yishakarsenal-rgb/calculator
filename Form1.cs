@@ -102,9 +102,7 @@ namespace calculator
         private void btnDivide_Click(object sender, EventArgs e) 
         { 
             SetOperator("/"); 
-        }
-
-        
+        }       
         private void btnDecimal_Click(object sender, EventArgs e)
         {
             if (isNewEntry)
