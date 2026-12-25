@@ -248,7 +248,6 @@ namespace calculator
             txtDisplay.Text = "0";
             isNewEntry = true;
         }
-
         private void btnNavProgrammer_Click(object sender, EventArgs e)
         {
             lblMode.Text = "Programmer";
