@@ -284,7 +284,6 @@ namespace calculator
                 isNewEntry = true;
             }
         }
-
         private void btnSciClear_Click(object sender, EventArgs e)
         {
             btnClear_Click(sender, e);
