@@ -288,12 +288,10 @@ namespace calculator
         {
             btnClear_Click(sender, e);
         }
-
         private void btnSciBack_Click(object sender, EventArgs e)
         {
             btnBackspace_Click(sender, e);
         }
-
         private void btnSciPi_Click(object sender, EventArgs e)
         {
             txtDisplay.Text = Math.PI.ToString();
