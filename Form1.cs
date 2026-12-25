@@ -207,7 +207,6 @@ namespace calculator
                 isNewEntry = true;
             }
         }
-
         private void btnSqrt_Click(object sender, EventArgs e)
         {
             if (double.TryParse(txtDisplay.Text, out double num))
