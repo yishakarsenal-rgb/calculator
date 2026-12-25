@@ -219,9 +219,7 @@ namespace calculator
                 txtDisplay.Text = Math.Sqrt(num).ToString();
                 isNewEntry = true;
             }
-        }
-
-        
+        }      
         private void btnMenu_Click(object sender, EventArgs e)
         {
             panelMenu.Visible = !panelMenu.Visible;
